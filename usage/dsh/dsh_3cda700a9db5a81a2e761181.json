@@ -1,0 +1,781 @@
+{
+  "created" : 1796009119670,
+  "home" : "/Users/oyamahappa/.dsh",
+  "id" : "dsh:3cda700a9db5a81a2e761181",
+  "nativeID" : "session-01ad11ef-c482-4073-a290-5b8509b7b697",
+  "project" : "/Users/oyamahappa/Documents/GitHub/Other_Assignments/XTY/Autovisor",
+  "provider" : "deepseek-account",
+  "source" : "dsh",
+  "title" : "DeepSeek 验证调用设置",
+  "updated" : 1796009829953,
+  "usage" : [
+    {
+      "cacheRead" : 57728,
+      "cacheWrite" : 0,
+      "id" : "22",
+      "input" : 2196,
+      "model" : "deepseek-flash",
+      "output" : 450,
+      "time" : 1796009149813
+    },
+    {
+      "cacheRead" : 60288,
+      "cacheWrite" : 0,
+      "id" : "32",
+      "input" : 1060,
+      "model" : "deepseek-flash",
+      "output" : 230,
+      "time" : 1796009152440
+    },
+    {
+      "cacheRead" : 61568,
+      "cacheWrite" : 0,
+      "id" : "44",
+      "input" : 4007,
+      "model" : "deepseek-flash",
+      "output" : 421,
+      "time" : 1796009156059
+    },
+    {
+      "cacheRead" : 65920,
+      "cacheWrite" : 0,
+      "id" : "58",
+      "input" : 8323,
+      "model" : "deepseek-flash",
+      "output" : 637,
+      "time" : 1796009161140
+    },
+    {
+      "cacheRead" : 74880,
+      "cacheWrite" : 0,
+      "id" : "68",
+      "input" : 2644,
+      "model" : "deepseek-flash",
+      "output" : 243,
+      "time" : 1796009163627
+    },
+    {
+      "cacheRead" : 77696,
+      "cacheWrite" : 0,
+      "id" : "78",
+      "input" : 3204,
+      "model" : "deepseek-flash",
+      "output" : 478,
+      "time" : 1796009166921
+    },
+    {
+      "cacheRead" : 81280,
+      "cacheWrite" : 0,
+      "id" : "92",
+      "input" : 3181,
+      "model" : "deepseek-flash",
+      "output" : 2282,
+      "time" : 1796009181719
+    },
+    {
+      "cacheRead" : 86656,
+      "cacheWrite" : 0,
+      "id" : "104",
+      "input" : 5149,
+      "model" : "deepseek-flash",
+      "output" : 590,
+      "time" : 1796009187069
+    },
+    {
+      "cacheRead" : 92288,
+      "cacheWrite" : 0,
+      "id" : "114",
+      "input" : 220,
+      "model" : "deepseek-flash",
+      "output" : 395,
+      "time" : 1796009190783
+    },
+    {
+      "cacheRead" : 92800,
+      "cacheWrite" : 0,
+      "id" : "125",
+      "input" : 796,
+      "model" : "deepseek-flash",
+      "output" : 152,
+      "time" : 1796009198535
+    },
+    {
+      "cacheRead" : 93696,
+      "cacheWrite" : 0,
+      "id" : "133",
+      "input" : 461,
+      "model" : "deepseek-flash",
+      "output" : 190,
+      "time" : 1796009200613
+    },
+    {
+      "cacheRead" : 94208,
+      "cacheWrite" : 0,
+      "id" : "143",
+      "input" : 229,
+      "model" : "deepseek-flash",
+      "output" : 189,
+      "time" : 1796009202879
+    },
+    {
+      "cacheRead" : 94592,
+      "cacheWrite" : 0,
+      "id" : "154",
+      "input" : 626,
+      "model" : "deepseek-flash",
+      "output" : 215,
+      "time" : 1796009212745
+    },
+    {
+      "cacheRead" : 95360,
+      "cacheWrite" : 0,
+      "id" : "164",
+      "input" : 168,
+      "model" : "deepseek-flash",
+      "output" : 373,
+      "time" : 1796009215538
+    },
+    {
+      "cacheRead" : 95872,
+      "cacheWrite" : 0,
+      "id" : "170",
+      "input" : 212,
+      "model" : "deepseek-flash",
+      "output" : 327,
+      "time" : 1796009217821
+    },
+    {
+      "cacheRead" : 96384,
+      "cacheWrite" : 0,
+      "id" : "182",
+      "input" : 273,
+      "model" : "deepseek-flash",
+      "output" : 633,
+      "time" : 1796009222946
+    },
+    {
+      "cacheRead" : 97280,
+      "cacheWrite" : 0,
+      "id" : "192",
+      "input" : 159,
+      "model" : "deepseek-flash",
+      "output" : 764,
+      "time" : 1796009228018
+    },
+    {
+      "cacheRead" : 98048,
+      "cacheWrite" : 0,
+      "id" : "202",
+      "input" : 185,
+      "model" : "deepseek-flash",
+      "output" : 88,
+      "time" : 1796009229557
+    },
+    {
+      "cacheRead" : 98304,
+      "cacheWrite" : 0,
+      "id" : "213",
+      "input" : 575,
+      "model" : "deepseek-flash",
+      "output" : 916,
+      "time" : 1796009235865
+    },
+    {
+      "cacheRead" : 99712,
+      "cacheWrite" : 0,
+      "id" : "225",
+      "input" : 798,
+      "model" : "deepseek-flash",
+      "output" : 931,
+      "time" : 1796009246778
+    },
+    {
+      "cacheRead" : 101248,
+      "cacheWrite" : 0,
+      "id" : "237",
+      "input" : 250,
+      "model" : "deepseek-flash",
+      "output" : 1597,
+      "time" : 1796009260048
+    },
+    {
+      "cacheRead" : 103040,
+      "cacheWrite" : 0,
+      "id" : "245",
+      "input" : 334,
+      "model" : "deepseek-flash",
+      "output" : 129,
+      "time" : 1796009261826
+    },
+    {
+      "cacheRead" : 103424,
+      "cacheWrite" : 0,
+      "id" : "255",
+      "input" : 2253,
+      "model" : "deepseek-flash",
+      "output" : 406,
+      "time" : 1796009264787
+    },
+    {
+      "cacheRead" : 105984,
+      "cacheWrite" : 0,
+      "id" : "265",
+      "input" : 785,
+      "model" : "deepseek-flash",
+      "output" : 211,
+      "time" : 1796009294562
+    },
+    {
+      "cacheRead" : 106880,
+      "cacheWrite" : 0,
+      "id" : "275",
+      "input" : 541,
+      "model" : "deepseek-flash",
+      "output" : 398,
+      "time" : 1796009304352
+    },
+    {
+      "cacheRead" : 107776,
+      "cacheWrite" : 0,
+      "id" : "285",
+      "input" : 230,
+      "model" : "deepseek-flash",
+      "output" : 292,
+      "time" : 1796009352631
+    },
+    {
+      "cacheRead" : 108288,
+      "cacheWrite" : 0,
+      "id" : "295",
+      "input" : 344,
+      "model" : "deepseek-flash",
+      "output" : 284,
+      "time" : 1796009355919
+    },
+    {
+      "cacheRead" : 108800,
+      "cacheWrite" : 0,
+      "id" : "305",
+      "input" : 457,
+      "model" : "deepseek-flash",
+      "output" : 355,
+      "time" : 1796009373398
+    },
+    {
+      "cacheRead" : 109568,
+      "cacheWrite" : 0,
+      "id" : "315",
+      "input" : 492,
+      "model" : "deepseek-flash",
+      "output" : 513,
+      "time" : 1796009377942
+    },
+    {
+      "cacheRead" : 110464,
+      "cacheWrite" : 0,
+      "id" : "325",
+      "input" : 216,
+      "model" : "deepseek-flash",
+      "output" : 431,
+      "time" : 1796009383683
+    },
+    {
+      "cacheRead" : 111104,
+      "cacheWrite" : 0,
+      "id" : "335",
+      "input" : 366,
+      "model" : "deepseek-flash",
+      "output" : 292,
+      "time" : 1796009391776
+    },
+    {
+      "cacheRead" : 111744,
+      "cacheWrite" : 0,
+      "id" : "345",
+      "input" : 273,
+      "model" : "deepseek-flash",
+      "output" : 1175,
+      "time" : 1796009400394
+    },
+    {
+      "cacheRead" : 113152,
+      "cacheWrite" : 0,
+      "id" : "355",
+      "input" : 371,
+      "model" : "deepseek-flash",
+      "output" : 404,
+      "time" : 1796009407289
+    },
+    {
+      "cacheRead" : 113792,
+      "cacheWrite" : 0,
+      "id" : "368",
+      "input" : 153,
+      "model" : "deepseek-flash",
+      "output" : 247,
+      "time" : 1796009410329
+    },
+    {
+      "cacheRead" : 114176,
+      "cacheWrite" : 0,
+      "id" : "380",
+      "input" : 219,
+      "model" : "deepseek-flash",
+      "output" : 427,
+      "time" : 1796009414323
+    },
+    {
+      "cacheRead" : 114816,
+      "cacheWrite" : 0,
+      "id" : "390",
+      "input" : 434,
+      "model" : "deepseek-flash",
+      "output" : 173,
+      "time" : 1796009416518
+    },
+    {
+      "cacheRead" : 115328,
+      "cacheWrite" : 0,
+      "id" : "398",
+      "input" : 3766,
+      "model" : "deepseek-flash",
+      "output" : 375,
+      "time" : 1796009419827
+    },
+    {
+      "cacheRead" : 119424,
+      "cacheWrite" : 0,
+      "id" : "406",
+      "input" : 204,
+      "model" : "deepseek-flash",
+      "output" : 2311,
+      "time" : 1796009434557
+    },
+    {
+      "cacheRead" : 121856,
+      "cacheWrite" : 0,
+      "id" : "418",
+      "input" : 230,
+      "model" : "deepseek-flash",
+      "output" : 1633,
+      "time" : 1796009451054
+    },
+    {
+      "cacheRead" : 123648,
+      "cacheWrite" : 0,
+      "id" : "428",
+      "input" : 324,
+      "model" : "deepseek-flash",
+      "output" : 269,
+      "time" : 1796009453978
+    },
+    {
+      "cacheRead" : 124160,
+      "cacheWrite" : 0,
+      "id" : "438",
+      "input" : 253,
+      "model" : "deepseek-flash",
+      "output" : 303,
+      "time" : 1796009457072
+    },
+    {
+      "cacheRead" : 124544,
+      "cacheWrite" : 0,
+      "id" : "448",
+      "input" : 213,
+      "model" : "deepseek-flash",
+      "output" : 226,
+      "time" : 1796009459887
+    },
+    {
+      "cacheRead" : 124800,
+      "cacheWrite" : 0,
+      "id" : "458",
+      "input" : 238,
+      "model" : "deepseek-flash",
+      "output" : 257,
+      "time" : 1796009462318
+    },
+    {
+      "cacheRead" : 125184,
+      "cacheWrite" : 0,
+      "id" : "468",
+      "input" : 280,
+      "model" : "deepseek-flash",
+      "output" : 311,
+      "time" : 1796009465936
+    },
+    {
+      "cacheRead" : 125696,
+      "cacheWrite" : 0,
+      "id" : "480",
+      "input" : 196,
+      "model" : "deepseek-flash",
+      "output" : 305,
+      "time" : 1796009468385
+    },
+    {
+      "cacheRead" : 126080,
+      "cacheWrite" : 0,
+      "id" : "490",
+      "input" : 141,
+      "model" : "deepseek-flash",
+      "output" : 767,
+      "time" : 1796009475089
+    },
+    {
+      "cacheRead" : 126976,
+      "cacheWrite" : 0,
+      "id" : "501",
+      "input" : 754,
+      "model" : "deepseek-flash",
+      "output" : 227,
+      "time" : 1796009483997
+    },
+    {
+      "cacheRead" : 127872,
+      "cacheWrite" : 0,
+      "id" : "511",
+      "input" : 163,
+      "model" : "deepseek-flash",
+      "output" : 244,
+      "time" : 1796009486648
+    },
+    {
+      "cacheRead" : 128256,
+      "cacheWrite" : 0,
+      "id" : "521",
+      "input" : 446,
+      "model" : "deepseek-flash",
+      "output" : 165,
+      "time" : 1796009495852
+    },
+    {
+      "cacheRead" : 128768,
+      "cacheWrite" : 0,
+      "id" : "531",
+      "input" : 3211,
+      "model" : "deepseek-flash",
+      "output" : 331,
+      "time" : 1796009501059
+    },
+    {
+      "cacheRead" : 132224,
+      "cacheWrite" : 0,
+      "id" : "541",
+      "input" : 709,
+      "model" : "deepseek-flash",
+      "output" : 430,
+      "time" : 1796009506705
+    },
+    {
+      "cacheRead" : 133248,
+      "cacheWrite" : 0,
+      "id" : "551",
+      "input" : 1331,
+      "model" : "deepseek-flash",
+      "output" : 588,
+      "time" : 1796009511500
+    },
+    {
+      "cacheRead" : 135040,
+      "cacheWrite" : 0,
+      "id" : "563",
+      "input" : 484,
+      "model" : "deepseek-flash",
+      "output" : 414,
+      "time" : 1796009514795
+    },
+    {
+      "cacheRead" : 135936,
+      "cacheWrite" : 0,
+      "id" : "575",
+      "input" : 205,
+      "model" : "deepseek-flash",
+      "output" : 1410,
+      "time" : 1796009524063
+    },
+    {
+      "cacheRead" : 137472,
+      "cacheWrite" : 0,
+      "id" : "587",
+      "input" : 317,
+      "model" : "deepseek-flash",
+      "output" : 651,
+      "time" : 1796009537196
+    },
+    {
+      "cacheRead" : 138368,
+      "cacheWrite" : 0,
+      "id" : "597",
+      "input" : 2175,
+      "model" : "deepseek-flash",
+      "output" : 3246,
+      "time" : 1796009559115
+    },
+    {
+      "cacheRead" : 57728,
+      "cacheWrite" : 0,
+      "id" : "605",
+      "input" : 14431,
+      "model" : "deepseek-flash",
+      "output" : 134,
+      "time" : 1796009563343
+    },
+    {
+      "cacheRead" : 72192,
+      "cacheWrite" : 0,
+      "id" : "616",
+      "input" : 700,
+      "model" : "deepseek-flash",
+      "output" : 1684,
+      "time" : 1796009575963
+    },
+    {
+      "cacheRead" : 74496,
+      "cacheWrite" : 0,
+      "id" : "632",
+      "input" : 137,
+      "model" : "deepseek-flash",
+      "output" : 142,
+      "time" : 1796009580494
+    },
+    {
+      "cacheRead" : 74752,
+      "cacheWrite" : 0,
+      "id" : "640",
+      "input" : 3297,
+      "model" : "deepseek-flash",
+      "output" : 236,
+      "time" : 1796009583021
+    },
+    {
+      "cacheRead" : 78208,
+      "cacheWrite" : 0,
+      "id" : "650",
+      "input" : 3357,
+      "model" : "deepseek-flash",
+      "output" : 300,
+      "time" : 1796009585970
+    },
+    {
+      "cacheRead" : 81792,
+      "cacheWrite" : 0,
+      "id" : "662",
+      "input" : 458,
+      "model" : "deepseek-flash",
+      "output" : 169,
+      "time" : 1796009587979
+    },
+    {
+      "cacheRead" : 82304,
+      "cacheWrite" : 0,
+      "id" : "672",
+      "input" : 3060,
+      "model" : "deepseek-flash",
+      "output" : 4827,
+      "time" : 1796009618764
+    },
+    {
+      "cacheRead" : 90112,
+      "cacheWrite" : 0,
+      "id" : "680",
+      "input" : 716,
+      "model" : "deepseek-flash",
+      "output" : 4132,
+      "time" : 1796009642751
+    },
+    {
+      "cacheRead" : 94848,
+      "cacheWrite" : 0,
+      "id" : "690",
+      "input" : 3422,
+      "model" : "deepseek-flash",
+      "output" : 266,
+      "time" : 1796009645732
+    },
+    {
+      "cacheRead" : 98432,
+      "cacheWrite" : 0,
+      "id" : "700",
+      "input" : 915,
+      "model" : "deepseek-flash",
+      "output" : 261,
+      "time" : 1796009649753
+    },
+    {
+      "cacheRead" : 99584,
+      "cacheWrite" : 0,
+      "id" : "715",
+      "input" : 760,
+      "model" : "deepseek-flash",
+      "output" : 435,
+      "time" : 1796009653449
+    },
+    {
+      "cacheRead" : 100736,
+      "cacheWrite" : 0,
+      "id" : "725",
+      "input" : 1817,
+      "model" : "deepseek-flash",
+      "output" : 5425,
+      "time" : 1796009684631
+    },
+    {
+      "cacheRead" : 107904,
+      "cacheWrite" : 0,
+      "id" : "733",
+      "input" : 505,
+      "model" : "deepseek-flash",
+      "output" : 5709,
+      "time" : 1796009709262
+    },
+    {
+      "cacheRead" : 113920,
+      "cacheWrite" : 0,
+      "id" : "745",
+      "input" : 216,
+      "model" : "deepseek-flash",
+      "output" : 178,
+      "time" : 1796009714834
+    },
+    {
+      "cacheRead" : 114304,
+      "cacheWrite" : 0,
+      "id" : "753",
+      "input" : 770,
+      "model" : "deepseek-flash",
+      "output" : 4912,
+      "time" : 1796009735703
+    },
+    {
+      "cacheRead" : 119808,
+      "cacheWrite" : 0,
+      "id" : "759",
+      "input" : 208,
+      "model" : "deepseek-flash",
+      "output" : 4009,
+      "time" : 1796009749740
+    },
+    {
+      "cacheRead" : 123904,
+      "cacheWrite" : 0,
+      "id" : "772",
+      "input" : 764,
+      "model" : "deepseek-flash",
+      "output" : 416,
+      "time" : 1796009753295
+    },
+    {
+      "cacheRead" : 125056,
+      "cacheWrite" : 0,
+      "id" : "780",
+      "input" : 386,
+      "model" : "deepseek-flash",
+      "output" : 468,
+      "time" : 1796009756895
+    },
+    {
+      "cacheRead" : 125696,
+      "cacheWrite" : 0,
+      "id" : "792",
+      "input" : 234,
+      "model" : "deepseek-flash",
+      "output" : 649,
+      "time" : 1796009762225
+    },
+    {
+      "cacheRead" : 126464,
+      "cacheWrite" : 0,
+      "id" : "804",
+      "input" : 810,
+      "model" : "deepseek-flash",
+      "output" : 221,
+      "time" : 1796009765693
+    },
+    {
+      "cacheRead" : 127360,
+      "cacheWrite" : 0,
+      "id" : "814",
+      "input" : 225,
+      "model" : "deepseek-flash",
+      "output" : 1198,
+      "time" : 1796009775083
+    },
+    {
+      "cacheRead" : 128640,
+      "cacheWrite" : 0,
+      "id" : "828",
+      "input" : 157,
+      "model" : "deepseek-flash",
+      "output" : 174,
+      "time" : 1796009782238
+    },
+    {
+      "cacheRead" : 128896,
+      "cacheWrite" : 0,
+      "id" : "836",
+      "input" : 818,
+      "model" : "deepseek-flash",
+      "output" : 124,
+      "time" : 1796009789090
+    },
+    {
+      "cacheRead" : 129664,
+      "cacheWrite" : 0,
+      "id" : "844",
+      "input" : 192,
+      "model" : "deepseek-flash",
+      "output" : 1423,
+      "time" : 1796009796681
+    },
+    {
+      "cacheRead" : 131072,
+      "cacheWrite" : 0,
+      "id" : "866",
+      "input" : 221,
+      "model" : "deepseek-flash",
+      "output" : 312,
+      "time" : 1796009799972
+    },
+    {
+      "cacheRead" : 131584,
+      "cacheWrite" : 0,
+      "id" : "878",
+      "input" : 2525,
+      "model" : "deepseek-flash",
+      "output" : 2598,
+      "time" : 1796009815172
+    },
+    {
+      "cacheRead" : 61440,
+      "cacheWrite" : 0,
+      "id" : "886",
+      "input" : 11722,
+      "model" : "deepseek-flash",
+      "output" : 135,
+      "time" : 1796009819007
+    },
+    {
+      "cacheRead" : 73216,
+      "cacheWrite" : 0,
+      "id" : "894",
+      "input" : 756,
+      "model" : "deepseek-flash",
+      "output" : 288,
+      "time" : 1796009823283
+    },
+    {
+      "cacheRead" : 74240,
+      "cacheWrite" : 0,
+      "id" : "904",
+      "input" : 278,
+      "model" : "deepseek-flash",
+      "output" : 826,
+      "time" : 1796009829869
+    }
+  ],
+  "warnings" : [
+
+  ]
+}

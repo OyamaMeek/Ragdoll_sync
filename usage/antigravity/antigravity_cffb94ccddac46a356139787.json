@@ -1,0 +1,366 @@
+{
+  "created" : 1796010767000,
+  "home" : "/Users/oyamahappa/.gemini/antigravity",
+  "id" : "antigravity:cffb94ccddac46a356139787",
+  "nativeID" : "91d4fb53-c050-4154-b606-2bee630c9530",
+  "project" : "/Volumes/SamsungSSD990PRO/GitHub/docker-easyconnect",
+  "source" : "antigravity",
+  "title" : "Docker Container Auto Restart Feature",
+  "updated" : 1796011597337,
+  "usage" : [
+    {
+      "cacheRead" : 0,
+      "cacheWrite" : 0,
+      "id" : "EfMMa_abHsO91e8Pn8iasQ8",
+      "input" : 15449,
+      "model" : "gemini-4-neon",
+      "output" : 192,
+      "time" : 1796010767736.343
+    },
+    {
+      "cacheRead" : 13392,
+      "cacheWrite" : 0,
+      "id" : "F_MMa6S-O6bU9tMPrKf-kA8",
+      "input" : 3735,
+      "model" : "gemini-4-neon",
+      "output" : 127,
+      "time" : 1796010774954.82
+    },
+    {
+      "cacheRead" : 15289,
+      "cacheWrite" : 0,
+      "id" : "IvMMa4CDPLLD0-kP8vLhuQg",
+      "input" : 2703,
+      "model" : "gemini-4-neon",
+      "output" : 374,
+      "time" : 1796010786172.62
+    },
+    {
+      "cacheRead" : 17993,
+      "cacheWrite" : 0,
+      "id" : "KPMMa6G4EufD0-kP3I7u0Q8",
+      "input" : 23268,
+      "model" : "gemini-4-neon",
+      "output" : 371,
+      "time" : 1796010791985.847
+    },
+    {
+      "cacheRead" : 41262,
+      "cacheWrite" : 0,
+      "id" : "MvMMa-25DOnZ9tMP-vT5gAo",
+      "input" : 4567,
+      "model" : "gemini-4-neon",
+      "output" : 363,
+      "time" : 1796010801262.209
+    },
+    {
+      "cacheRead" : 45830,
+      "cacheWrite" : 0,
+      "id" : "OPMMa-DnNbeY0-kPrvOciAc",
+      "input" : 18553,
+      "model" : "gemini-4-neon",
+      "output" : 233,
+      "time" : 1796010807953.231
+    },
+    {
+      "cacheRead" : 64384,
+      "cacheWrite" : 0,
+      "id" : "PvMMa9zfD_Wz1e8Prcil6Ag",
+      "input" : 21239,
+      "model" : "gemini-4-neon",
+      "output" : 104,
+      "time" : 1796010813206.695
+    },
+    {
+      "cacheRead" : 83574,
+      "cacheWrite" : 0,
+      "id" : "RPMMa_PzMOe00-kPwrGvgAo",
+      "input" : 3528,
+      "model" : "gemini-4-neon",
+      "output" : 112,
+      "time" : 1796010819892.724
+    },
+    {
+      "cacheRead" : 87103,
+      "cacheWrite" : 0,
+      "id" : "SfMMa6qVEfnV9tMPs_iagAw",
+      "input" : 2088,
+      "model" : "gemini-4-neon",
+      "output" : 1205,
+      "time" : 1796010824260.227
+    },
+    {
+      "cacheRead" : 89192,
+      "cacheWrite" : 0,
+      "id" : "WfMMa6CALtjY9tMPl5nY-QU",
+      "input" : 3699,
+      "model" : "gemini-4-neon",
+      "output" : 1796,
+      "time" : 1796010840794.857
+    },
+    {
+      "cacheRead" : 92892,
+      "cacheWrite" : 0,
+      "id" : "bfMMa8DQK8Gx2roPvMDo8Qk",
+      "input" : 4816,
+      "model" : "gemini-4-neon",
+      "output" : 1279,
+      "time" : 1796010860685.309
+    },
+    {
+      "cacheRead" : 97709,
+      "cacheWrite" : 0,
+      "id" : "hPMMa6KjDufD0-kP9-W58AM",
+      "input" : 4374,
+      "model" : "gemini-4-neon",
+      "output" : 78,
+      "time" : 1796010883264.464
+    },
+    {
+      "cacheRead" : 102084,
+      "cacheWrite" : 0,
+      "id" : "ivMMa5XmAZOw2roPpYG16AE",
+      "input" : 3504,
+      "model" : "gemini-4-neon",
+      "output" : 2929,
+      "time" : 1796010888772.115
+    },
+    {
+      "cacheRead" : 105589,
+      "cacheWrite" : 0,
+      "id" : "p_MMa82RKuSi9tMP7eDr8Ac",
+      "input" : 4491,
+      "model" : "gemini-4-neon",
+      "output" : 2794,
+      "time" : 1796010918761.323
+    },
+    {
+      "cacheRead" : 110081,
+      "cacheWrite" : 0,
+      "id" : "yPMMa-7iA-uM1e8PkM7S4QQ",
+      "input" : 2887,
+      "model" : "gemini-4-neon",
+      "output" : 5065,
+      "time" : 1796010951117.061
+    },
+    {
+      "cacheRead" : 112969,
+      "cacheWrite" : 0,
+      "id" : "_fMMa8jJIPWz1e8Prcil6Ag",
+      "input" : 6967,
+      "model" : "gemini-4-neon",
+      "output" : 341,
+      "time" : 1796011004521.561
+    },
+    {
+      "cacheRead" : 117887,
+      "cacheWrite" : 0,
+      "id" : "DvQMa5eKL6m40-kP3JTZ4Aw",
+      "input" : 3944,
+      "model" : "gemini-4-neon",
+      "output" : 6263,
+      "time" : 1796011020991.155
+    },
+    {
+      "cacheRead" : 121832,
+      "cacheWrite" : 0,
+      "id" : "SvQMa-DgNeKx1e8PxfvGyAk",
+      "input" : 6544,
+      "model" : "gemini-4-neon",
+      "output" : 125,
+      "time" : 1796011081337.461
+    },
+    {
+      "cacheRead" : 128377,
+      "cacheWrite" : 0,
+      "id" : "T_QMa47mI-791e8PpYyo0Qg",
+      "input" : 6627,
+      "model" : "gemini-4-neon",
+      "output" : 7219,
+      "time" : 1796011086513.078
+    },
+    {
+      "cacheRead" : 135005,
+      "cacheWrite" : 0,
+      "id" : "gvQMa7qZPNPB1e8PueKL0Ak",
+      "input" : 7350,
+      "model" : "gemini-4-neon",
+      "output" : 560,
+      "time" : 1796011138021.182
+    },
+    {
+      "cacheRead" : 140306,
+      "cacheWrite" : 0,
+      "id" : "jfQMa-jcLL3e2roPiYq0kQ8",
+      "input" : 2737,
+      "model" : "gemini-4-neon",
+      "output" : 631,
+      "time" : 1796011148766.325
+    },
+    {
+      "cacheRead" : 140994,
+      "cacheWrite" : 0,
+      "id" : "mfQMa8KKD7Gy9tMPtPqx8QI",
+      "input" : 3092,
+      "model" : "gemini-4-neon",
+      "output" : 10868,
+      "time" : 1796011160220.013
+    },
+    {
+      "cacheRead" : 144087,
+      "cacheWrite" : 0,
+      "id" : "6fQMa5-pLsL92roPnovpoAY",
+      "input" : 11106,
+      "model" : "gemini-4-neon",
+      "output" : 9285,
+      "time" : 1796011241263.255
+    },
+    {
+      "cacheRead" : 155194,
+      "cacheWrite" : 0,
+      "id" : "L_UMa_vNHf_zrfcPp9Lz4AU",
+      "input" : 9699,
+      "model" : "gemini-4-neon",
+      "output" : 117,
+      "time" : 1796011310293.664
+    },
+    {
+      "cacheRead" : 162844,
+      "cacheWrite" : 0,
+      "id" : "NPUMa7q4EOnZ9tMP-vT5gAo",
+      "input" : 3046,
+      "model" : "gemini-4-neon",
+      "output" : 915,
+      "time" : 1796011315119.688
+    },
+    {
+      "cacheRead" : 163841,
+      "cacheWrite" : 0,
+      "id" : "P_UMa4ThFKTcvr0Pl-z04QQ",
+      "input" : 3095,
+      "model" : "gemini-4-neon",
+      "output" : 1325,
+      "time" : 1796011326507.514
+    },
+    {
+      "cacheRead" : 165947,
+      "cacheWrite" : 0,
+      "id" : "UvUMa_fgELbv2roPosLQmAE",
+      "input" : 2780,
+      "model" : "gemini-4-neon",
+      "output" : 655,
+      "time" : 1796011345722.654
+    },
+    {
+      "cacheRead" : 166678,
+      "cacheWrite" : 0,
+      "id" : "X_UMa46tCtew1e8P4-vZiAM",
+      "input" : 2949,
+      "model" : "gemini-4-neon",
+      "output" : 312,
+      "time" : 1796011358166.056
+    },
+    {
+      "cacheRead" : 167578,
+      "cacheWrite" : 0,
+      "id" : "bPUMa9z7E7LWrfcPuvCS-AI",
+      "input" : 3035,
+      "model" : "gemini-4-neon",
+      "output" : 349,
+      "time" : 1796011371569.054
+    },
+    {
+      "cacheRead" : 170614,
+      "cacheWrite" : 0,
+      "id" : "ifUMa6KgDc3n2roPhJCJuAg",
+      "input" : 3946,
+      "model" : "gemini-4-neon",
+      "output" : 683,
+      "time" : 1796011400016.992
+    },
+    {
+      "cacheRead" : 172511,
+      "cacheWrite" : 0,
+      "id" : "l_UMa7SHEPWz1e8P2IOlkAU",
+      "input" : 2982,
+      "model" : "gemini-4-neon",
+      "output" : 303,
+      "time" : 1796011414687.832
+    },
+    {
+      "cacheRead" : 174857,
+      "cacheWrite" : 0,
+      "id" : "wvUMa_rSDsLi2roPiY_syQw",
+      "input" : 2313,
+      "model" : "gemini-4-neon",
+      "output" : 163,
+      "time" : 1796011457131.447
+    },
+    {
+      "cacheRead" : 175494,
+      "cacheWrite" : 0,
+      "id" : "yfUMa77-MOLs2roPpIq9UA",
+      "input" : 2176,
+      "model" : "gemini-4-neon",
+      "output" : 150,
+      "time" : 1796011464744.534
+    },
+    {
+      "cacheRead" : 175621,
+      "cacheWrite" : 0,
+      "id" : "1PUMa6jqBrTcvr0PlseQkQ8",
+      "input" : 2280,
+      "model" : "gemini-4-neon",
+      "output" : 1128,
+      "time" : 1796011475034.213
+    },
+    {
+      "cacheRead" : 175852,
+      "cacheWrite" : 0,
+      "id" : "5_UMa7fuMq3Z9tMP9Jvv8Ao",
+      "input" : 3249,
+      "model" : "gemini-4-neon",
+      "output" : 281,
+      "time" : 1796011494670.641
+    },
+    {
+      "cacheRead" : 177052,
+      "cacheWrite" : 0,
+      "id" : "B_YMa_mFOue00-kPwrGvgAo",
+      "input" : 2598,
+      "model" : "gemini-4-neon",
+      "output" : 237,
+      "time" : 1796011526779.34
+    },
+    {
+      "cacheRead" : 177601,
+      "cacheWrite" : 0,
+      "id" : "G_YMa_j_Hrbu2roPor-s2QU",
+      "input" : 2418,
+      "model" : "gemini-4-neon",
+      "output" : 88,
+      "time" : 1796011546220.156
+    },
+    {
+      "cacheRead" : 177970,
+      "cacheWrite" : 0,
+      "id" : "JvYMa_XZK6K02roP3LOiUQ",
+      "input" : 2316,
+      "model" : "gemini-4-neon",
+      "output" : 73,
+      "time" : 1796011557618.326
+    },
+    {
+      "cacheRead" : 178237,
+      "cacheWrite" : 0,
+      "id" : "R_YMa4_uJMLC0-kPiZ7SgQQ",
+      "input" : 3272,
+      "model" : "gemini-4-neon",
+      "output" : 174,
+      "time" : 1796011590795.832
+    }
+  ],
+  "warnings" : [
+
+  ]
+}
