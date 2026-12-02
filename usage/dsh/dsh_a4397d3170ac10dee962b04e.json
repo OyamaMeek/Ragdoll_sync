@@ -7,7 +7,7 @@
   "provider" : "glm",
   "source" : "dsh",
   "title" : "隐私照片泄露漏洞报告",
-  "updated" : 1796134495563,
+  "updated" : 1796135229190,
   "usage" : [
     {
       "cacheRead" : 0,
@@ -269,6 +269,114 @@
       "model" : "glm-5.4",
       "output" : 301,
       "time" : 1796134495513
+    },
+    {
+      "cacheRead" : 111424,
+      "cacheWrite" : 0,
+      "id" : "405",
+      "input" : 429,
+      "model" : "glm-5.4",
+      "output" : 7732,
+      "time" : 1796135017627
+    },
+    {
+      "cacheRead" : 111808,
+      "cacheWrite" : 0,
+      "id" : "424",
+      "input" : 7926,
+      "model" : "glm-5.4",
+      "output" : 373,
+      "time" : 1796135023973
+    },
+    {
+      "cacheRead" : 119680,
+      "cacheWrite" : 0,
+      "id" : "434",
+      "input" : 572,
+      "model" : "glm-5.4",
+      "output" : 1931,
+      "time" : 1796135092640
+    },
+    {
+      "cacheRead" : 120192,
+      "cacheWrite" : 0,
+      "id" : "451",
+      "input" : 2323,
+      "model" : "glm-5.4",
+      "output" : 246,
+      "time" : 1796135097655
+    },
+    {
+      "cacheRead" : 122496,
+      "cacheWrite" : 0,
+      "id" : "460",
+      "input" : 314,
+      "model" : "glm-5.4",
+      "output" : 3079,
+      "time" : 1796135161960
+    },
+    {
+      "cacheRead" : 122752,
+      "cacheWrite" : 0,
+      "id" : "467",
+      "input" : 7067,
+      "model" : "glm-5.4",
+      "output" : 2402,
+      "time" : 1796135183260
+    },
+    {
+      "cacheRead" : 55616,
+      "cacheWrite" : 0,
+      "id" : "474",
+      "input" : 19774,
+      "model" : "glm-5.4",
+      "output" : 955,
+      "time" : 1796135192075
+    },
+    {
+      "cacheRead" : 75328,
+      "cacheWrite" : 0,
+      "id" : "501",
+      "input" : 1028,
+      "model" : "glm-5.4",
+      "output" : 164,
+      "time" : 1796135194898
+    },
+    {
+      "cacheRead" : 76352,
+      "cacheWrite" : 0,
+      "id" : "510",
+      "input" : 1626,
+      "model" : "glm-5.4",
+      "output" : 130,
+      "time" : 1796135201813
+    },
+    {
+      "cacheRead" : 77952,
+      "cacheWrite" : 0,
+      "id" : "515",
+      "input" : 171,
+      "model" : "glm-5.4",
+      "output" : 229,
+      "time" : 1796135209774
+    },
+    {
+      "cacheRead" : 78080,
+      "cacheWrite" : 0,
+      "id" : "524",
+      "input" : 372,
+      "model" : "glm-5.4",
+      "output" : 898,
+      "time" : 1796135219689
+    },
+    {
+      "cacheRead" : 78400,
+      "cacheWrite" : 0,
+      "id" : "541",
+      "input" : 1009,
+      "model" : "glm-5.4",
+      "output" : 645,
+      "time" : 1796135229133
     }
   ],
   "warnings" : [
