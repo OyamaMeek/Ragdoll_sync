@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $815.25 | 32,501/32,501 条用量已定价 |
-| 总 Token | 4,315,114,462 | 74 个会话缺少用量 |
-| 会话 | 1,240 | 当前归档范围 |
+| 估算总成本 | $817.93 | 32,625/32,625 条用量已定价 |
+| 总 Token | 4,326,077,818 | 74 个会话缺少用量 |
+| 会话 | 1,247 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -25,18 +25,18 @@
 | Ragdoll | 334,158,245 | 74 | $55.78 |
 | DSH | 293,556,051 | 59 | $28.52 |
 | PrivateWork | 189,404,570 | 52 | $38.39 |
-| NodesSubManage | 167,734,538 | 26 | $28.93 |
+| NodesSubManage | 178,583,389 | 30 | $30.80 |
 
 ### 最近会话
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [增加菜单启动退出和运行状态](usage/codex/codex_2ca829598695d9aa5ce36b21.json) | codex | NodesSubManage | 2026-12-02 |
-| [Guardian review](usage/codex/codex_13d8f207f2be680198ed4b2d.json) | codex | NodesSubManage | 2026-12-02 |
-| [Ideological And Law UI Redesign](usage/antigravity/antigravity_bfb6861c00240593346756e2.json) | antigravity | Hziee-question | 2026-12-02 |
-| [高亮提交并推送按钮](usage/codex/codex_c5b72e1769779d9e659c2f0f.json) | codex | Ragdoll | 2026-12-02 |
-| [Guardian review](usage/codex/codex_c0c88a9b1200dec42b5b225f.json) | codex | Ragdoll | 2026-12-02 |
-| [添加强制修改密码管理菜单](usage/codex/codex_89733f9b6806055e2c2c022b.json) | codex | NodesSubManage | 2026-12-02 |
+| [Generating Non-Semantic Integer Selection](usage/antigravity/antigravity_516f11b7fd49089845047c34.json) | antigravity | Antigravity-Work | 2026-12-02 |
+| [Random Integer Selection Task](usage/antigravity/antigravity_997f7f046c8a2b2f2b4a8913.json) | antigravity | Antigravity-Work | 2026-12-02 |
+| [Random Integer Sequence Generation](usage/antigravity/antigravity_4850f6a64b07901841645323.json) | antigravity | Antigravity-Work | 2026-12-02 |
+| [将密码长度设为至少 8 位](usage/codex/codex_12e84b38595679dd12b6a409.json) | codex | NodesSubManage | 2026-12-02 |
+| [Guardian review](usage/codex/codex_1e0a04e6a0fa7c75bd2d5d7e.json) | codex | NodesSubManage | 2026-12-02 |
+| [添加一键安装脚本](usage/codex/codex_53aa39259bf18b68304c70d3.json) | codex | NodesSubManage | 2026-12-02 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 

@@ -1,0 +1,411 @@
+{
+  "created" : 1796213633606.969,
+  "home" : "/Users/oyamahappa/.codex",
+  "id" : "codex:53aa39259bf18b68304c70d3",
+  "nativeID" : "01a236ac-ef73-7c93-bf4e-9e7596dc03aa",
+  "project" : "/Volumes/SamsungSSD990PRO/GitHub/NodesSubManage",
+  "source" : "codex",
+  "title" : "添加一键安装脚本",
+  "updated" : 1796214149560,
+  "usage" : [
+    {
+      "cacheRead" : 14976,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100b85d73087d0a986f85e5832e5f0",
+      "input" : 27445,
+      "model" : "gpt-6.2-sol",
+      "output" : 69,
+      "time" : 1796213640131
+    },
+    {
+      "cacheRead" : 42368,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100b88e36c87d09f1d7b4a687da65e",
+      "input" : 410,
+      "model" : "gpt-6.2-sol",
+      "output" : 238,
+      "time" : 1796213646618
+    },
+    {
+      "cacheRead" : 42624,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100b8f517887d0a8f6b69cc9171d96",
+      "input" : 6730,
+      "model" : "gpt-6.2-sol",
+      "output" : 214,
+      "time" : 1796213652621
+    },
+    {
+      "cacheRead" : 49280,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100b9549f087d0a2568d6a6f618f27",
+      "input" : 12063,
+      "model" : "gpt-6.2-sol",
+      "output" : 500,
+      "time" : 1796213665854
+    },
+    {
+      "cacheRead" : 61312,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100ba55ec887d09fdf11d93a587eaa",
+      "input" : 3497,
+      "model" : "gpt-6.2-sol",
+      "output" : 792,
+      "time" : 1796213689147
+    },
+    {
+      "cacheRead" : 64640,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100bbcbf2c87d08147cd15dd316a80",
+      "input" : 2846,
+      "model" : "gpt-6.2-sol",
+      "output" : 915,
+      "time" : 1796213715324
+    },
+    {
+      "cacheRead" : 67456,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100bd3ed1c87d084eb1e74c32d1753",
+      "input" : 2499,
+      "model" : "gpt-6.2-sol",
+      "output" : 1671,
+      "time" : 1796213750188
+    },
+    {
+      "cacheRead" : 69760,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100bf6b59887d0b271b562fdf34ba7",
+      "input" : 1890,
+      "model" : "gpt-6.2-sol",
+      "output" : 36,
+      "time" : 1796213753288
+    },
+    {
+      "cacheRead" : 71552,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100bf9de4887d0a06d0e77a40b0892",
+      "input" : 206,
+      "model" : "gpt-6.2-sol",
+      "output" : 2661,
+      "time" : 1796213808353
+    },
+    {
+      "cacheRead" : 71552,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c30e43887d0a02e51ae4f61fc10",
+      "input" : 2891,
+      "model" : "gpt-6.2-sol",
+      "output" : 551,
+      "time" : 1796213821782
+    },
+    {
+      "cacheRead" : 74368,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c42639087d0b362bd9f548471a8",
+      "input" : 2890,
+      "model" : "gpt-6.2-sol",
+      "output" : 385,
+      "time" : 1796213835290
+    },
+    {
+      "cacheRead" : 77184,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c4ebde487d0be8646a0ccfa76d9",
+      "input" : 5196,
+      "model" : "gpt-6.2-sol",
+      "output" : 325,
+      "time" : 1796213846785
+    },
+    {
+      "cacheRead" : 82304,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c5763f887d0815f5312cda86614",
+      "input" : 1570,
+      "model" : "gpt-6.2-sol",
+      "output" : 148,
+      "time" : 1796213851391
+    },
+    {
+      "cacheRead" : 83840,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c5c916c87d0b3948c90d07df2f8",
+      "input" : 2324,
+      "model" : "gpt-6.2-sol",
+      "output" : 175,
+      "time" : 1796213857265
+    },
+    {
+      "cacheRead" : 86144,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c61e02487d0873c90f5ee426ab3",
+      "input" : 1524,
+      "model" : "gpt-6.2-sol",
+      "output" : 224,
+      "time" : 1796213864420
+    },
+    {
+      "cacheRead" : 87424,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c6901d487d08cf2ae20f270ac9d",
+      "input" : 2932,
+      "model" : "gpt-6.2-sol",
+      "output" : 1328,
+      "time" : 1796213893184
+    },
+    {
+      "cacheRead" : 90240,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c85c46887d0a137aaf4b902ba6f",
+      "input" : 1468,
+      "model" : "gpt-6.2-sol",
+      "output" : 540,
+      "time" : 1796213905510
+    },
+    {
+      "cacheRead" : 91520,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c93045087d0b9166a8330012bf6",
+      "input" : 758,
+      "model" : "gpt-6.2-sol",
+      "output" : 99,
+      "time" : 1796213910162
+    },
+    {
+      "cacheRead" : 92032,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c96b2f487d0a3244bea1a1bd44b",
+      "input" : 681,
+      "model" : "gpt-6.2-sol",
+      "output" : 258,
+      "time" : 1796213917116
+    },
+    {
+      "cacheRead" : 92544,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100c9dc91487d0a78b64faf5089b3a",
+      "input" : 1533,
+      "model" : "gpt-6.2-sol",
+      "output" : 770,
+      "time" : 1796213935676
+    },
+    {
+      "cacheRead" : 93824,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100cb51f2c87d08a7def173b864c00",
+      "input" : 1512,
+      "model" : "gpt-6.2-sol",
+      "output" : 685,
+      "time" : 1796213958739
+    },
+    {
+      "cacheRead" : 95104,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100cc84c5c87d0899c3f7b9b90aa51",
+      "input" : 1835,
+      "model" : "gpt-6.2-sol",
+      "output" : 316,
+      "time" : 1796213968645
+    },
+    {
+      "cacheRead" : 96896,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100cd11ffc87d09e1bca11e74237be",
+      "input" : 1182,
+      "model" : "gpt-6.2-sol",
+      "output" : 460,
+      "time" : 1796213979191
+    },
+    {
+      "cacheRead" : 97920,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100cdbac2887d0903de220a60a5cfb",
+      "input" : 642,
+      "model" : "gpt-6.2-sol",
+      "output" : 166,
+      "time" : 1796213983954
+    },
+    {
+      "cacheRead" : 98432,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100ce573d487d09ed778490eb0cdc4",
+      "input" : 523,
+      "model" : "gpt-6.2-sol",
+      "output" : 483,
+      "time" : 1796214001032
+    },
+    {
+      "cacheRead" : 98944,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100cf1cb4c87d09114e27f03ffa616",
+      "input" : 1178,
+      "model" : "gpt-6.2-sol",
+      "output" : 694,
+      "time" : 1796214016845
+    },
+    {
+      "cacheRead" : 99968,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d01a24487d082bdeadd6922b12e",
+      "input" : 965,
+      "model" : "gpt-6.2-sol",
+      "output" : 72,
+      "time" : 1796214020150
+    },
+    {
+      "cacheRead" : 100736,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d04a48487d09d86ea7048e82eac",
+      "input" : 378,
+      "model" : "gpt-6.2-sol",
+      "output" : 165,
+      "time" : 1796214025113
+    },
+    {
+      "cacheRead" : 100992,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d11b2d887d0b92c3dc965338343",
+      "input" : 519,
+      "model" : "gpt-6.2-sol",
+      "output" : 97,
+      "time" : 1796214037148
+    },
+    {
+      "cacheRead" : 101248,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d16a07887d0a810fbe982d5bf22",
+      "input" : 390,
+      "model" : "gpt-6.2-sol",
+      "output" : 28,
+      "time" : 1796214040507
+    },
+    {
+      "cacheRead" : 101504,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d19ffc487d0b5b266f39eb1b8ae",
+      "input" : 192,
+      "model" : "gpt-6.2-sol",
+      "output" : 63,
+      "time" : 1796214044956
+    },
+    {
+      "cacheRead" : 101504,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d1d74e887d09773520429fc37e9",
+      "input" : 314,
+      "model" : "gpt-6.2-sol",
+      "output" : 95,
+      "time" : 1796214048469
+    },
+    {
+      "cacheRead" : 101760,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d210fd087d0b0c182f566300d52",
+      "input" : 329,
+      "model" : "gpt-6.2-sol",
+      "output" : 172,
+      "time" : 1796214053663
+    },
+    {
+      "cacheRead" : 102016,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d27724c87d08ca673c3dab79a81",
+      "input" : 379,
+      "model" : "gpt-6.2-sol",
+      "output" : 168,
+      "time" : 1796214060239
+    },
+    {
+      "cacheRead" : 102272,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d2dc3fc87d08874663d2c7a681d",
+      "input" : 491,
+      "model" : "gpt-6.2-sol",
+      "output" : 637,
+      "time" : 1796214076946
+    },
+    {
+      "cacheRead" : 102528,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d3f321887d09b8b05d9884af7ce",
+      "input" : 950,
+      "model" : "gpt-6.2-sol",
+      "output" : 465,
+      "time" : 1796214089626
+    },
+    {
+      "cacheRead" : 103296,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d4af5e487d0891a02587ffffc3d",
+      "input" : 708,
+      "model" : "gpt-6.2-sol",
+      "output" : 304,
+      "time" : 1796214098010
+    },
+    {
+      "cacheRead" : 103808,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d5365a887d0b92ff9f16b527f3b",
+      "input" : 1244,
+      "model" : "gpt-6.2-sol",
+      "output" : 73,
+      "time" : 1796214102004
+    },
+    {
+      "cacheRead" : 104832,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d569be087d08a060fe19c574094",
+      "input" : 1184,
+      "model" : "gpt-6.2-sol",
+      "output" : 524,
+      "time" : 1796214114287
+    },
+    {
+      "cacheRead" : 105856,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d62f97887d0819543d4584de908",
+      "input" : 1528,
+      "model" : "gpt-6.2-sol",
+      "output" : 181,
+      "time" : 1796214120065
+    },
+    {
+      "cacheRead" : 107136,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d6d1c4087d08004334579901619",
+      "input" : 563,
+      "model" : "gpt-6.2-sol",
+      "output" : 222,
+      "time" : 1796214130848
+    },
+    {
+      "cacheRead" : 107648,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d74505887d085e8325382734baa",
+      "input" : 303,
+      "model" : "gpt-6.2-sol",
+      "output" : 56,
+      "time" : 1796214135360
+    },
+    {
+      "cacheRead" : 107904,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d77e00087d08492c996517187e2",
+      "input" : 219,
+      "model" : "gpt-6.2-sol",
+      "output" : 203,
+      "time" : 1796214141079
+    },
+    {
+      "cacheRead" : 107904,
+      "cacheWrite" : 0,
+      "id" : "resp_024cdf1dea3bd0d9016b100d7e4a8087d0a44a7e424332c9b0",
+      "input" : 617,
+      "model" : "gpt-6.2-sol",
+      "output" : 273,
+      "time" : 1796214149509
+    }
+  ],
+  "warnings" : [
+
+  ]
+}
