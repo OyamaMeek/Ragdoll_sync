@@ -4,8 +4,8 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $900.68 | 35,616/35,616 条用量已定价 |
-| 总 Token | 4,706,617,576 | 79 个会话缺少用量 |
+| 估算总成本 | $903.98 | 35,736/35,736 条用量已定价 |
+| 总 Token | 4,726,861,665 | 77 个会话缺少用量 |
 | 会话 | 1,325 | 当前归档范围 |
 
 ### Token 活跃度
@@ -24,19 +24,19 @@
 | NodesSubManage | 422,744,720 | 69 | $81.73 |
 | Motion | 393,040,743 | 37 | $174.59 |
 | Ragdoll | 350,524,282 | 77 | $61.98 |
-| DSH | 293,556,051 | 59 | $28.52 |
+| DSH | 298,051,066 | 59 | $28.62 |
 | PrivateWork | 189,404,570 | 52 | $38.39 |
 
 ### 最近会话
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
+| [国内代理与IXP中转研究](usage/dsh/dsh_c38b2ae5067e5733de58605b.json) | dsh | DSH | 2026-12-04 |
+| [拆分任务交给代码执行](usage/dsh/dsh_254030827be0ad78449f1f5f.json) | dsh | dsh-Subcon | 2026-12-04 |
 | [自定义进度显示效果](usage/antigravity/antigravity_741da0cb15ceeaf369cec2ac.json) | antigravity | dsh-Subcon | 2026-12-04 |
-| [session-1c1fd15d-6fa2-4ae5-85a3-a66e7e7a3f80](usage/dsh/dsh_254030827be0ad78449f1f5f.json) | dsh | dsh-Subcon | 2026-12-04 |
 | [Delegating Tasks to Codex](usage/antigravity/antigravity_e5413f97d18ab81fe9db0789.json) | antigravity | dsh-Subcon | 2026-12-04 |
 | [# Task Spec (由 Antigravity 总控下发) 为 dsh-subcon 补齐后端“实时外包进度采集、全通道中止能力与本地 SSE 推送”链路（不要修改 src/client.js，](usage/codex/codex_d44669460d027f8348bd6c58.json) | codex | dsh-Subcon | 2026-12-04 |
 | [子任务隐藏逆向请求](usage/dsh/dsh_00c1d7dbb38bdd470b3a58cf.json) | dsh | dsh-Subcon | 2026-12-04 |
-| [隐藏子任务的逆向请求属性](usage/dsh/dsh_365d369cdfb22f7173b0f260.json) | dsh | dsh-Subcon | 2026-12-04 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
