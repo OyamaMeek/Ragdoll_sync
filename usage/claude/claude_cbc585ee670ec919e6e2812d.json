@@ -1,0 +1,780 @@
+{
+  "created" : 1796712455808,
+  "home" : "/Users/oyamahappa/.claude",
+  "id" : "claude:cbc585ee670ec919e6e2812d",
+  "nativeID" : "acaa370d-c164-4324-8d4f-e3a3c7991b4f",
+  "project" : "/Users/oyamahappa/Documents/GitHub/HappaNotes",
+  "source" : "claude",
+  "title" : "C语言函数知识清单",
+  "updated" : 1796713971522,
+  "usage" : [
+    {
+      "cacheRead" : 37583,
+      "cacheWrite" : 33236,
+      "id" : "msg_011ChooyPgQgeNx7bLbvUwdf",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 340,
+      "time" : 1796712462629
+    },
+    {
+      "cacheRead" : 70819,
+      "cacheWrite" : 2155,
+      "id" : "msg_011Chooyh8tnjBAkR5akHM2F",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 161,
+      "time" : 1796712465197
+    },
+    {
+      "cacheRead" : 72974,
+      "cacheWrite" : 7746,
+      "id" : "msg_011ChooytGsGMrVvtwBBNnXg",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 569,
+      "time" : 1796712471777
+    },
+    {
+      "cacheRead" : 80720,
+      "cacheWrite" : 4454,
+      "id" : "msg_011ChoozMtY4mKhKDB26VbKZ",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 407,
+      "time" : 1796712476371
+    },
+    {
+      "cacheRead" : 85174,
+      "cacheWrite" : 3464,
+      "id" : "msg_011ChoozhKpwKtsmU7fKWEMa",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 166,
+      "time" : 1796712478685
+    },
+    {
+      "cacheRead" : 88638,
+      "cacheWrite" : 25255,
+      "id" : "msg_011ChoozucGBqQPPnbGFEsMJ",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 170,
+      "time" : 1796712482009
+    },
+    {
+      "cacheRead" : 113893,
+      "cacheWrite" : 5832,
+      "id" : "msg_011Chop17k1miSyiNcAZwZpz",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 3419,
+      "time" : 1796712515869
+    },
+    {
+      "cacheRead" : 119725,
+      "cacheWrite" : 3864,
+      "id" : "msg_011Chop3cde4t1nqErr1WM5Q",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 262,
+      "time" : 1796712518743
+    },
+    {
+      "cacheRead" : 123589,
+      "cacheWrite" : 4831,
+      "id" : "msg_011Chop3pfwJK1TcDX6RmMH4",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 164,
+      "time" : 1796712520821
+    },
+    {
+      "cacheRead" : 128420,
+      "cacheWrite" : 8076,
+      "id" : "msg_011Chop3yTXNXypupM8ZCh8Y",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 346,
+      "time" : 1796712524840
+    },
+    {
+      "cacheRead" : 136496,
+      "cacheWrite" : 431,
+      "id" : "msg_011Chop4L426GoAjMYFy3Nfg",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 8634,
+      "time" : 1796712602497
+    },
+    {
+      "cacheRead" : 136927,
+      "cacheWrite" : 8835,
+      "id" : "msg_011ChopA5SMfRSH14XjoNCbb",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 432,
+      "time" : 1796712607462
+    },
+    {
+      "cacheRead" : 145762,
+      "cacheWrite" : 1091,
+      "id" : "msg_011ChopAMpMFaxdNMy1Yuq4k",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 842,
+      "time" : 1796712614185
+    },
+    {
+      "cacheRead" : 146853,
+      "cacheWrite" : 1070,
+      "id" : "msg_011ChopAs1X2SAL3Eoty7axT",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 13922,
+      "time" : 1796712718101
+    },
+    {
+      "cacheRead" : 147923,
+      "cacheWrite" : 14091,
+      "id" : "msg_011ChopJXZxHM1bzjCCSDe5e",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1084,
+      "time" : 1796712726758
+    },
+    {
+      "cacheRead" : 162014,
+      "cacheWrite" : 1343,
+      "id" : "msg_011ChopK9vEi5uKBckR7jWpB",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 144,
+      "time" : 1796712729528
+    },
+    {
+      "cacheRead" : 163357,
+      "cacheWrite" : 588,
+      "id" : "msg_011ChopKZUpgXQviuuYWPZyF",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 174,
+      "time" : 1796712734531
+    },
+    {
+      "cacheRead" : 163945,
+      "cacheWrite" : 848,
+      "id" : "msg_011ChopLCiSKgFKWuzcKSTHy",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 605,
+      "time" : 1796712747014
+    },
+    {
+      "cacheRead" : 164793,
+      "cacheWrite" : 671,
+      "id" : "msg_011ChopLeYTBtzEF7h86VxAk",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 186,
+      "time" : 1796712749605
+    },
+    {
+      "cacheRead" : 165464,
+      "cacheWrite" : 327,
+      "id" : "msg_011ChopLvTAfnAuXowrxNLVw",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 749,
+      "time" : 1796712757841
+    },
+    {
+      "cacheRead" : 165791,
+      "cacheWrite" : 1762,
+      "id" : "msg_011ChopMU1ikNigdDQ5eg9We",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 410,
+      "time" : 1796712762452
+    },
+    {
+      "cacheRead" : 167553,
+      "cacheWrite" : 459,
+      "id" : "msg_011ChopMnWTkNuZGVHSoiioC",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 166,
+      "time" : 1796712764631
+    },
+    {
+      "cacheRead" : 168012,
+      "cacheWrite" : 4385,
+      "id" : "msg_011ChopMwp3z6Zcvf4kiNsFn",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1074,
+      "time" : 1796712773397
+    },
+    {
+      "cacheRead" : 172397,
+      "cacheWrite" : 1240,
+      "id" : "msg_011ChopNbyyDtvY1hry9mWw8",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 132,
+      "time" : 1796712775590
+    },
+    {
+      "cacheRead" : 173637,
+      "cacheWrite" : 151,
+      "id" : "msg_011ChopNkvEsigZepN9fnM2w",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1155,
+      "time" : 1796712787529
+    },
+    {
+      "cacheRead" : 174943,
+      "cacheWrite" : 24,
+      "id" : "msg_011ChopQTFuszs1q19sqZeh7",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 760,
+      "time" : 1796712806542
+    },
+    {
+      "cacheRead" : 174967,
+      "cacheWrite" : 1578,
+      "id" : "msg_011ChopR359F3RCpDTgJe7B8",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 874,
+      "time" : 1796712814428
+    },
+    {
+      "cacheRead" : 176545,
+      "cacheWrite" : 997,
+      "id" : "msg_011ChopRcw7Ao7iPmX7uP6B1",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 446,
+      "time" : 1796712818781
+    },
+    {
+      "cacheRead" : 177542,
+      "cacheWrite" : 637,
+      "id" : "msg_011ChopRxAVf9yH6YGESsUXn",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 718,
+      "time" : 1796712827077
+    },
+    {
+      "cacheRead" : 178897,
+      "cacheWrite" : 6,
+      "id" : "msg_011ChopT1aAWadgrEapyZ3g2",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 562,
+      "time" : 1796712839621
+    },
+    {
+      "cacheRead" : 178903,
+      "cacheWrite" : 1366,
+      "id" : "msg_011ChopTUioaWnrSYx7vSbLT",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1041,
+      "time" : 1796712847930
+    },
+    {
+      "cacheRead" : 180269,
+      "cacheWrite" : 1439,
+      "id" : "msg_011ChopU6sS3iAb5tFzC2WMg",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 202,
+      "time" : 1796712850643
+    },
+    {
+      "cacheRead" : 181708,
+      "cacheWrite" : 310,
+      "id" : "msg_011ChopUHhJRmd5m4pqt4rkG",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 320,
+      "time" : 1796712854320
+    },
+    {
+      "cacheRead" : 182338,
+      "cacheWrite" : 2892,
+      "id" : "msg_011ChopZJ7179ZFZGzGVGCKo",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 1133,
+      "time" : 1796712929868
+    },
+    {
+      "cacheRead" : 185230,
+      "cacheWrite" : 1847,
+      "id" : "msg_011ChopaAPBhrKFt1p68bCrZ",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 407,
+      "time" : 1796712935726
+    },
+    {
+      "cacheRead" : 187077,
+      "cacheWrite" : 697,
+      "id" : "msg_011ChopadPPsh98mnumx9two",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1508,
+      "time" : 1796712949696
+    },
+    {
+      "cacheRead" : 187774,
+      "cacheWrite" : 2008,
+      "id" : "msg_011ChopcbgknoSyhByfGKMcG",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 173,
+      "time" : 1796712965478
+    },
+    {
+      "cacheRead" : 189782,
+      "cacheWrite" : 9040,
+      "id" : "msg_011ChopcpDa2FgiHzARApsnP",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 2142,
+      "time" : 1796712990953
+    },
+    {
+      "cacheRead" : 198822,
+      "cacheWrite" : 2319,
+      "id" : "msg_011Chopeo7tuDHN16tHLvoqn",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 281,
+      "time" : 1796712996472
+    },
+    {
+      "cacheRead" : 201141,
+      "cacheWrite" : 525,
+      "id" : "msg_011ChopkKhoA7XZfTxSAHMRm",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 352,
+      "time" : 1796713072052
+    },
+    {
+      "cacheRead" : 201666,
+      "cacheWrite" : 538,
+      "id" : "msg_011ChopnwXt7SiPhYMDxYd9o",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 820,
+      "time" : 1796713110987
+    },
+    {
+      "cacheRead" : 202204,
+      "cacheWrite" : 1219,
+      "id" : "msg_011ChopoiudvYjTybTHMaAVj",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 14123,
+      "time" : 1796713251485
+    },
+    {
+      "cacheRead" : 203423,
+      "cacheWrite" : 14289,
+      "id" : "msg_011Chopyr8zhrebwbxf2Fhdc",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 6074,
+      "time" : 1796713301344
+    },
+    {
+      "cacheRead" : 217712,
+      "cacheWrite" : 6349,
+      "id" : "msg_011Choq3oYay6LnrnoTr8PB9",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 348,
+      "time" : 1796713309265
+    },
+    {
+      "cacheRead" : 224061,
+      "cacheWrite" : 9985,
+      "id" : "msg_011Choq48h1vbgrFYq9tZ6U8",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 972,
+      "time" : 1796713321575
+    },
+    {
+      "cacheRead" : 234046,
+      "cacheWrite" : 1242,
+      "id" : "msg_011Choq51zxwVALJW2rPaqGK",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 2220,
+      "time" : 1796713337265
+    },
+    {
+      "cacheRead" : 235288,
+      "cacheWrite" : 2958,
+      "id" : "msg_011Choq6NfCtuigNpphvC1T7",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 177,
+      "time" : 1796713342743
+    },
+    {
+      "cacheRead" : 238246,
+      "cacheWrite" : 9814,
+      "id" : "msg_011Choq6ehMdUSnvGQq4EJyX",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 2652,
+      "time" : 1796713366433
+    },
+    {
+      "cacheRead" : 248060,
+      "cacheWrite" : 3086,
+      "id" : "msg_011Choq8rUarGuQGugNFmM3V",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1639,
+      "time" : 1796713389729
+    },
+    {
+      "cacheRead" : 251146,
+      "cacheWrite" : 2295,
+      "id" : "msg_011ChoqAMjkm5GDyfDGnJFda",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 2158,
+      "time" : 1796713413350
+    },
+    {
+      "cacheRead" : 253441,
+      "cacheWrite" : 2808,
+      "id" : "msg_011ChoqC7K96LDZHSpmFw3N2",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 282,
+      "time" : 1796713422379
+    },
+    {
+      "cacheRead" : 256249,
+      "cacheWrite" : 9087,
+      "id" : "msg_011ChoqCUiW9k5RXi2ysSFkr",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 940,
+      "time" : 1796713432336
+    },
+    {
+      "cacheRead" : 265336,
+      "cacheWrite" : 14146,
+      "id" : "msg_011ChoqDCoKdwPuJnz7Tyb1g",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 3214,
+      "time" : 1796713463997
+    },
+    {
+      "cacheRead" : 279482,
+      "cacheWrite" : 3588,
+      "id" : "msg_011ChoqFWcC9Q1buw4PmXPqH",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 130,
+      "time" : 1796713466102
+    },
+    {
+      "cacheRead" : 283070,
+      "cacheWrite" : 342,
+      "id" : "msg_011ChoqFf4gcrRR4FhUVkY5A",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 691,
+      "time" : 1796713471454
+    },
+    {
+      "cacheRead" : 283412,
+      "cacheWrite" : 887,
+      "id" : "msg_011ChoqGW2Viy7HxVKgLy8v9",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 183,
+      "time" : 1796713479979
+    },
+    {
+      "cacheRead" : 284299,
+      "cacheWrite" : 8988,
+      "id" : "msg_011ChoqGhii3oyW6dkdKPPsp",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 1581,
+      "time" : 1796713493751
+    },
+    {
+      "cacheRead" : 293287,
+      "cacheWrite" : 1984,
+      "id" : "msg_011ChoqJ6PVu8q15aUkvf32u",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 453,
+      "time" : 1796713503097
+    },
+    {
+      "cacheRead" : 295271,
+      "cacheWrite" : 22455,
+      "id" : "msg_011ChoqJRaezSXFXeixd5zmJ",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 2037,
+      "time" : 1796713521042
+    },
+    {
+      "cacheRead" : 317726,
+      "cacheWrite" : 2346,
+      "id" : "msg_011ChoqL87EomNWAVtyavL84",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 363,
+      "time" : 1796713530115
+    },
+    {
+      "cacheRead" : 320072,
+      "cacheWrite" : 17966,
+      "id" : "msg_011ChoqLRr5jEFEcEugJYgvd",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 952,
+      "time" : 1796713542251
+    },
+    {
+      "cacheRead" : 338038,
+      "cacheWrite" : 1069,
+      "id" : "msg_011ChoqMHKtuTV7xafZ7Y9CJ",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 617,
+      "time" : 1796713549818
+    },
+    {
+      "cacheRead" : 339107,
+      "cacheWrite" : 851,
+      "id" : "msg_011ChoqNCPGT1GT7bCbTqB1Y",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 363,
+      "time" : 1796713558694
+    },
+    {
+      "cacheRead" : 339958,
+      "cacheWrite" : 17966,
+      "id" : "msg_011ChoqNcfmWHks3oV3fzBWT",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 288,
+      "time" : 1796713565266
+    },
+    {
+      "cacheRead" : 357924,
+      "cacheWrite" : 4679,
+      "id" : "msg_011ChoqP2WEDZf9jCwgYhnV5",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 973,
+      "time" : 1796713599296
+    },
+    {
+      "cacheRead" : 362603,
+      "cacheWrite" : 1489,
+      "id" : "msg_011ChoqT47aWjkzcLiuYgexg",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1358,
+      "time" : 1796713633441
+    },
+    {
+      "cacheRead" : 364092,
+      "cacheWrite" : 1744,
+      "id" : "msg_011ChoqVyEUMiTdgGhxtgXhX",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 427,
+      "time" : 1796713664777
+    },
+    {
+      "cacheRead" : 365836,
+      "cacheWrite" : 592,
+      "id" : "msg_011ChoqWabUTGfCmxjzpK3cF",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1090,
+      "time" : 1796713678039
+    },
+    {
+      "cacheRead" : 47416,
+      "cacheWrite" : 46323,
+      "id" : "msg_011Choqg8R9oCY7THWrjUcVq",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1206,
+      "time" : 1796713809666
+    },
+    {
+      "cacheRead" : 93739,
+      "cacheWrite" : 2100,
+      "id" : "msg_011ChoqhML4JnoGTB6qtpftS",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 683,
+      "time" : 1796713822167
+    },
+    {
+      "cacheRead" : 95839,
+      "cacheWrite" : 694,
+      "id" : "msg_011Choqi4HfBsmokzND5xvCD",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 402,
+      "time" : 1796713827826
+    },
+    {
+      "cacheRead" : 96533,
+      "cacheWrite" : 440,
+      "id" : "msg_011Choqio49qtMSmgSQPSTrN",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1458,
+      "time" : 1796713848322
+    },
+    {
+      "cacheRead" : 96973,
+      "cacheWrite" : 1567,
+      "id" : "msg_011ChoqkLzYwz1yvh3m24yMW",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 363,
+      "time" : 1796713859157
+    },
+    {
+      "cacheRead" : 98540,
+      "cacheWrite" : 482,
+      "id" : "msg_011ChoqkkYQL8LCmdWQzspAi",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 659,
+      "time" : 1796713866902
+    },
+    {
+      "cacheRead" : 99022,
+      "cacheWrite" : 985,
+      "id" : "msg_011ChoqmNXMZS9YRyPCQxTp8",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 787,
+      "time" : 1796713877702
+    },
+    {
+      "cacheRead" : 100007,
+      "cacheWrite" : 866,
+      "id" : "msg_011Choqn8BRptGhScQLM9b2x",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 2238,
+      "time" : 1796713897773
+    },
+    {
+      "cacheRead" : 100873,
+      "cacheWrite" : 2434,
+      "id" : "msg_011ChoqokkPQG6B8AS3jNFBD",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 810,
+      "time" : 1796713908657
+    },
+    {
+      "cacheRead" : 103307,
+      "cacheWrite" : 1266,
+      "id" : "msg_011ChoqpdfGd1QwLkzAm4oSq",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 537,
+      "time" : 1796713918980
+    },
+    {
+      "cacheRead" : 104573,
+      "cacheWrite" : 4388,
+      "id" : "msg_011Choqq6vrM9jX1ec6jnc15",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 174,
+      "time" : 1796713922065
+    },
+    {
+      "cacheRead" : 108961,
+      "cacheWrite" : 2819,
+      "id" : "msg_011ChoqqLNz73BySz3Taj52f",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 1403,
+      "time" : 1796713936454
+    },
+    {
+      "cacheRead" : 111780,
+      "cacheWrite" : 1528,
+      "id" : "msg_011ChoqrQR6wXmzA2weVSs69",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 210,
+      "time" : 1796713939819
+    },
+    {
+      "cacheRead" : 113308,
+      "cacheWrite" : 261,
+      "id" : "msg_011Choqrgt3oRUjXSjQfaUaH",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 795,
+      "time" : 1796713949909
+    },
+    {
+      "cacheRead" : 114364,
+      "cacheWrite" : 4,
+      "id" : "msg_011ChoqsrHsJWrRHbcb6HuwA",
+      "input" : 4,
+      "model" : "claude-opus-5-5",
+      "output" : 380,
+      "time" : 1796713960663
+    },
+    {
+      "cacheRead" : 114368,
+      "cacheWrite" : 489,
+      "id" : "msg_011ChoqtDBEGmdrDL27ApmNT",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 590,
+      "time" : 1796713966577
+    },
+    {
+      "cacheRead" : 114857,
+      "cacheWrite" : 737,
+      "id" : "msg_011ChoqtfKMC9DgrsmDzgmBd",
+      "input" : 2,
+      "model" : "claude-opus-5-5",
+      "output" : 241,
+      "time" : 1796713971163
+    }
+  ],
+  "warnings" : [
+
+  ]
+}
