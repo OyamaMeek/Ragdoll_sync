@@ -4,13 +4,13 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $963.09 | 37,481/37,481 条用量已定价 |
-| 总 Token | 4,935,837,675 | 79 个会话缺少用量 |
-| 会话 | 1,390 | 当前归档范围 |
+| 估算总成本 | $972.38 | 37,635/37,635 条用量已定价 |
+| 总 Token | 4,949,209,463 | 79 个会话缺少用量 |
+| 会话 | 1,403 | 当前归档范围 |
 
 ### Token 活跃度
 
-2025-12-09 至 2026-12-08 · 按本地日期统计，绿色越浅表示用量越高。
+2025-12-10 至 2026-12-09 · 按本地日期统计，绿色越浅表示用量越高。
 
 ![过去一年每日 Token 用量热力图](ragdoll-token-activity.svg)
 
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [查找 GLM-5.2 发布时间](usage/codex/codex_814cbe1a2c7849b1eb95585b.json) | codex | Codex | 2026-12-08 |
-| [Modify Codex 外包 To Subcon](usage/antigravity/antigravity_fca98d9bd94ff788736d9d2e.json) | antigravity | dsh-Subcon | 2026-12-08 |
-| [DSH and Codex Task Interaction](usage/antigravity/antigravity_b2408d1855f9e5bb20d3dfa0.json) | antigravity | dsh-Subcon | 2026-12-08 |
-| [Knowledge Base Cutoff Date](usage/antigravity/antigravity_52c6fcc9e9a9a877d555b5bd.json) | antigravity | Antigravity-Work | 2026-12-08 |
-| [整理思政错题并推送](usage/codex/codex_58eb8c4c7a7c6ae7748ee9e1.json) | codex | blind-spots | 2026-12-08 |
-| [Guardian review](usage/codex/codex_b5113592259ea50b09eb606e.json) | codex | blind-spots | 2026-12-08 |
+| [Analyzing Millennium Rule Horror Prompt](usage/antigravity/antigravity_e17f99c82c13dd39b399624e.json) | antigravity | Antigravity-Work | 2026-12-09 |
+| [6583ef6c-3031-4162-bdf2-2d50e7b5a441](usage/antigravity/antigravity_d2ead9416604538fa3dc44b7.json) | antigravity | Antigravity-Work | 2026-12-09 |
+| [54d63cdd-9085-454e-b8bd-9048118e703e](usage/antigravity/antigravity_5f9d1b3c397b40dad78baba3.json) | antigravity | Antigravity-Work | 2026-12-09 |
+| [bd92f3d7-7127-413b-9458-daa6a6efb959](usage/antigravity/antigravity_5b4a9af1d46dcb6deb06f4b9.json) | antigravity | Antigravity-Work | 2026-12-09 |
+| [默认主动派单与Purge生效机制](usage/antigravity/antigravity_895b8a3fb38c3c63cd37d114.json) | antigravity | dsh-Subcon | 2026-12-09 |
+| [把html的笔记给我整理出一个期末知识清单](usage/claude/claude_948c7fb531dae5b3c822db89.json) | claude | HappaNotes | 2026-12-09 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
