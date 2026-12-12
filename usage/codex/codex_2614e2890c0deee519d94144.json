@@ -1,0 +1,528 @@
+{
+  "created" : 1797088631071.02,
+  "home" : "/Users/oyamahappa/.codex",
+  "id" : "codex:2614e2890c0deee519d94144",
+  "nativeID" : "01a26ad4-012b-7b50-8fd2-647306fab3da",
+  "project" : "/Users/oyamahappa/Documents/Agent/Codex",
+  "source" : "codex",
+  "title" : "逐题OCR并核对261212",
+  "updated" : 1797090130407,
+  "usage" : [
+    {
+      "cacheRead" : 11008,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6579708487d0acd2ae9183844298",
+      "input" : 20114,
+      "model" : "gpt-6.3-astra",
+      "output" : 165,
+      "time" : 1797088639662
+    },
+    {
+      "cacheRead" : 31232,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6580e66c87d087431cc842b121ac",
+      "input" : 750,
+      "model" : "gpt-6.3-astra",
+      "output" : 114,
+      "time" : 1797088645466
+    },
+    {
+      "cacheRead" : 32000,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6586394087d0b1362a6e0528a8fc",
+      "input" : 5909,
+      "model" : "gpt-6.3-astra",
+      "output" : 166,
+      "time" : 1797088651562
+    },
+    {
+      "cacheRead" : 38016,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d658caa7487d0a174cd3dce6525d9",
+      "input" : 571,
+      "model" : "gpt-6.3-astra",
+      "output" : 453,
+      "time" : 1797088711207
+    },
+    {
+      "cacheRead" : 38912,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65c8261887d0b7ddb834b0cc2fad",
+      "input" : 638,
+      "model" : "gpt-6.3-astra",
+      "output" : 78,
+      "time" : 1797088718084
+    },
+    {
+      "cacheRead" : 39552,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65ceff6887d0bcf26234fa1ce1a8",
+      "input" : 1785,
+      "model" : "gpt-6.3-astra",
+      "output" : 117,
+      "time" : 1797088722774
+    },
+    {
+      "cacheRead" : 41344,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65d3c8b887d0924f0d6f2b3f5a05",
+      "input" : 1524,
+      "model" : "gpt-6.3-astra",
+      "output" : 281,
+      "time" : 1797088730796
+    },
+    {
+      "cacheRead" : 43008,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65e5f72887d091e94dc5a32fee3d",
+      "input" : 385,
+      "model" : "gpt-6.3-astra",
+      "output" : 188,
+      "time" : 1797088749950
+    },
+    {
+      "cacheRead" : 43520,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65eeec4087d09bf0b239b49c5cac",
+      "input" : 1096,
+      "model" : "gpt-6.3-astra",
+      "output" : 112,
+      "time" : 1797088756048
+    },
+    {
+      "cacheRead" : 44672,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65f6575487d09bddffc5120b3bc2",
+      "input" : 1308,
+      "model" : "gpt-6.3-astra",
+      "output" : 136,
+      "time" : 1797088762764
+    },
+    {
+      "cacheRead" : 45952,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65fbee2487d09c96b92db42f4490",
+      "input" : 659,
+      "model" : "gpt-6.3-astra",
+      "output" : 20,
+      "time" : 1797088766072
+    },
+    {
+      "cacheRead" : 46464,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d65ff534887d0b8c798593cf8c693",
+      "input" : 1933,
+      "model" : "gpt-6.3-astra",
+      "output" : 178,
+      "time" : 1797088773073
+    },
+    {
+      "cacheRead" : 48384,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d66065fd087d0a9e9b24251abab6a",
+      "input" : 273,
+      "model" : "gpt-6.3-astra",
+      "output" : 103,
+      "time" : 1797088778821
+    },
+    {
+      "cacheRead" : 48640,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d660bc4b087d0a9bc52539875d5b3",
+      "input" : 245,
+      "model" : "gpt-6.3-astra",
+      "output" : 371,
+      "time" : 1797088789656
+    },
+    {
+      "cacheRead" : 49024,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d661acca087d08fe38f8f025cadaf",
+      "input" : 3431,
+      "model" : "gpt-6.3-astra",
+      "output" : 94,
+      "time" : 1797088800264
+    },
+    {
+      "cacheRead" : 51840,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6621333087d0a1ab70599321fdf8",
+      "input" : 1002,
+      "model" : "gpt-6.3-astra",
+      "output" : 427,
+      "time" : 1797088812452
+    },
+    {
+      "cacheRead" : 53120,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d662e705887d08500b7d0e1cca387",
+      "input" : 4095,
+      "model" : "gpt-6.3-astra",
+      "output" : 155,
+      "time" : 1797088821609
+    },
+    {
+      "cacheRead" : 57344,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d66377b5087d09717f75703d747d9",
+      "input" : 5429,
+      "model" : "gpt-6.3-astra",
+      "output" : 1855,
+      "time" : 1797088863383
+    },
+    {
+      "cacheRead" : 64512,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d666665b887d08c2452242fa9d3ff",
+      "input" : 3845,
+      "model" : "gpt-6.3-astra",
+      "output" : 189,
+      "time" : 1797088877177
+    },
+    {
+      "cacheRead" : 68352,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d667a6dd887d0a2faf654251e5387",
+      "input" : 6808,
+      "model" : "gpt-6.3-astra",
+      "output" : 120,
+      "time" : 1797088895062
+    },
+    {
+      "cacheRead" : 74880,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d667ffed487d0a93fb2464d19cf00",
+      "input" : 419,
+      "model" : "gpt-6.3-astra",
+      "output" : 2082,
+      "time" : 1797088940883
+    },
+    {
+      "cacheRead" : 77312,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d66b0269487d0b72e7736e0eb7013",
+      "input" : 5736,
+      "model" : "gpt-6.3-astra",
+      "output" : 83,
+      "time" : 1797088998726
+    },
+    {
+      "cacheRead" : 82688,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d66e83f6c87d0932569766612d7f3",
+      "input" : 812,
+      "model" : "gpt-6.3-astra",
+      "output" : 996,
+      "time" : 1797089022865
+    },
+    {
+      "cacheRead" : 83328,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6700088c87d0895e8fc129562b16",
+      "input" : 338,
+      "model" : "gpt-6.3-astra",
+      "output" : 151,
+      "time" : 1797089030029
+    },
+    {
+      "cacheRead" : 83712,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d67077dd487d0a69295700dad85bc",
+      "input" : 1945,
+      "model" : "gpt-6.3-astra",
+      "output" : 179,
+      "time" : 1797089036844
+    },
+    {
+      "cacheRead" : 85760,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d671764cc87d08b69dff32fc6e7c0",
+      "input" : 150,
+      "model" : "gpt-6.3-astra",
+      "output" : 120,
+      "time" : 1797089052878
+    },
+    {
+      "cacheRead" : 85888,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d671f2bb487d0816f5394378dfb4c",
+      "input" : 2027,
+      "model" : "gpt-6.3-astra",
+      "output" : 470,
+      "time" : 1797089067146
+    },
+    {
+      "cacheRead" : 88192,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d672c032887d085ef594e307901fc",
+      "input" : 806,
+      "model" : "gpt-6.3-astra",
+      "output" : 1440,
+      "time" : 1797089098610
+    },
+    {
+      "cacheRead" : 90240,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d674d443087d081004d60d4320569",
+      "input" : 6537,
+      "model" : "gpt-6.3-astra",
+      "output" : 1675,
+      "time" : 1797089137313
+    },
+    {
+      "cacheRead" : 98432,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d677337d487d0b47dc5911e43d212",
+      "input" : 5057,
+      "model" : "gpt-6.3-astra",
+      "output" : 107,
+      "time" : 1797089144563
+    },
+    {
+      "cacheRead" : 103424,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d677a6a0887d09de33a8942265429",
+      "input" : 5839,
+      "model" : "gpt-6.3-astra",
+      "output" : 2516,
+      "time" : 1797089199723
+    },
+    {
+      "cacheRead" : 111616,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d67b103ec87d0b2c10d3153783ea9",
+      "input" : 5746,
+      "model" : "gpt-6.3-astra",
+      "output" : 130,
+      "time" : 1797089207928
+    },
+    {
+      "cacheRead" : 117376,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d67b9be2887d080804c3550a00d53",
+      "input" : 6375,
+      "model" : "gpt-6.3-astra",
+      "output" : 98,
+      "time" : 1797089214059
+    },
+    {
+      "cacheRead" : 123776,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d67c0127c87d095eb705fea54266a",
+      "input" : 9020,
+      "model" : "gpt-6.3-astra",
+      "output" : 97,
+      "time" : 1797089221100
+    },
+    {
+      "cacheRead" : 132736,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d67c6980487d0865a0e09388269ed",
+      "input" : 3686,
+      "model" : "gpt-6.3-astra",
+      "output" : 2621,
+      "time" : 1797089279650
+    },
+    {
+      "cacheRead" : 138880,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6800aa8087d0acba2b477e2f3b5b",
+      "input" : 403,
+      "model" : "gpt-6.3-astra",
+      "output" : 288,
+      "time" : 1797089291014
+    },
+    {
+      "cacheRead" : 139520,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d680bf9a087d0a2d2095fb859d63b",
+      "input" : 411,
+      "model" : "gpt-6.3-astra",
+      "output" : 308,
+      "time" : 1797089301126
+    },
+    {
+      "cacheRead" : 140160,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6817372487d0aaaec5a2a0c1c281",
+      "input" : 3599,
+      "model" : "gpt-6.3-astra",
+      "output" : 1221,
+      "time" : 1797089330665
+    },
+    {
+      "cacheRead" : 144768,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6833a03087d0845e3a33779a9cba",
+      "input" : 1148,
+      "model" : "gpt-6.3-astra",
+      "output" : 1280,
+      "time" : 1797089366231
+    },
+    {
+      "cacheRead" : 147072,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6857212c87d0acc226a650fad20a",
+      "input" : 922,
+      "model" : "gpt-6.3-astra",
+      "output" : 424,
+      "time" : 1797089380584
+    },
+    {
+      "cacheRead" : 148352,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6867541887d092d689d8df049cb1",
+      "input" : 2239,
+      "model" : "gpt-6.3-astra",
+      "output" : 1203,
+      "time" : 1797089413354
+    },
+    {
+      "cacheRead" : 151680,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6886658087d09f0fc0c44de12fe1",
+      "input" : 1802,
+      "model" : "gpt-6.3-astra",
+      "output" : 173,
+      "time" : 1797089420244
+    },
+    {
+      "cacheRead" : 153472,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6a89495c87d0b81dc98c66a1392b",
+      "input" : 1898,
+      "model" : "gpt-6.3-astra",
+      "output" : 1068,
+      "time" : 1797089955919
+    },
+    {
+      "cacheRead" : 156288,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6aa531b487d0adc09c4af711a040",
+      "input" : 1420,
+      "model" : "gpt-6.3-astra",
+      "output" : 300,
+      "time" : 1797089970586
+    },
+    {
+      "cacheRead" : 157824,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6ab370f887d0b879976df94db166",
+      "input" : 3999,
+      "model" : "gpt-6.3-astra",
+      "output" : 35,
+      "time" : 1797089975148
+    },
+    {
+      "cacheRead" : 161664,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6ab8707c87d087b0321af665fb8b",
+      "input" : 5217,
+      "model" : "gpt-6.3-astra",
+      "output" : 59,
+      "time" : 1797089979727
+    },
+    {
+      "cacheRead" : 166784,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6abc9fc487d093387c9ba768072f",
+      "input" : 4744,
+      "model" : "gpt-6.3-astra",
+      "output" : 271,
+      "time" : 1797089992899
+    },
+    {
+      "cacheRead" : 171648,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6ad6fdb087d09e9713e4402f631a",
+      "input" : 3430,
+      "model" : "gpt-6.3-astra",
+      "output" : 257,
+      "time" : 1797090015328
+    },
+    {
+      "cacheRead" : 175104,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6ae0532487d0bd124ab80a2db253",
+      "input" : 727,
+      "model" : "gpt-6.3-astra",
+      "output" : 136,
+      "time" : 1797090021485
+    },
+    {
+      "cacheRead" : 175744,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6ae680bc87d0a1a3f108aca39188",
+      "input" : 1185,
+      "model" : "gpt-6.3-astra",
+      "output" : 1571,
+      "time" : 1797090056325
+    },
+    {
+      "cacheRead" : 178304,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b099b9487d080a9fd1d057d16c5",
+      "input" : 1451,
+      "model" : "gpt-6.3-astra",
+      "output" : 129,
+      "time" : 1797090064672
+    },
+    {
+      "cacheRead" : 179712,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b1195ec87d0ba2a6d3e22e4f522",
+      "input" : 453,
+      "model" : "gpt-6.3-astra",
+      "output" : 85,
+      "time" : 1797090070118
+    },
+    {
+      "cacheRead" : 180096,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b1ec8d087d0ba265890ec17deb6",
+      "input" : 2423,
+      "model" : "gpt-6.3-astra",
+      "output" : 85,
+      "time" : 1797090084854
+    },
+    {
+      "cacheRead" : 182400,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b291d2087d08d82ae993812ad6e",
+      "input" : 575,
+      "model" : "gpt-6.3-astra",
+      "output" : 211,
+      "time" : 1797090095338
+    },
+    {
+      "cacheRead" : 183040,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b303d2487d0a68111f4e4998882",
+      "input" : 317,
+      "model" : "gpt-6.3-astra",
+      "output" : 160,
+      "time" : 1797090101745
+    },
+    {
+      "cacheRead" : 183296,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b39e0bc87d0a2140d41c8f8a7a1",
+      "input" : 606,
+      "model" : "gpt-6.3-astra",
+      "output" : 84,
+      "time" : 1797090111645
+    },
+    {
+      "cacheRead" : 183808,
+      "cacheWrite" : 0,
+      "id" : "resp_097b37c6661d0e1c016b1d6b4c4f2487d0bd4b89477233b99b",
+      "input" : 326,
+      "model" : "gpt-6.3-astra",
+      "output" : 133,
+      "time" : 1797090130385
+    }
+  ],
+  "warnings" : [
+
+  ]
+}
