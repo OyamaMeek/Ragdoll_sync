@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,137.91 | 40,688/42,680 条用量已定价 |
-| 总 Token | 5,643,698,789 | 84 个会话缺少用量 |
-| 会话 | 1,578 | 当前归档范围 |
+| 估算总成本 | $1,138.09 | 40,749/43,042 条用量已定价 |
+| 总 Token | 5,670,858,018 | 84 个会话缺少用量 |
+| 会话 | 1,593 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -19,7 +19,7 @@
 | 项目 | Token | 会话 | 估算成本 |
 | --- | ---: | ---: | ---: |
 | Codex | 1,123,752,744 | 467 | $157.92 |
-| codex-question-bank | 671,031,486 | 89 | $104.92 |
+| codex-question-bank | 671,328,501 | 89 | $104.92 |
 | docker-easyconnect | 494,467,937 | 103 | $80.52 |
 | NodesSubManage | 483,928,799 | 77 | $98.46 |
 | Motion | 393,040,743 | 37 | $174.59 |
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [导出两份期中试卷为4:3 PDF](usage/codex/codex_64fb2efa6c7db5de34ac1670.json) | codex | codex-question-bank | 2026-12-17 |
-| [Guardian review](usage/codex/codex_d2548e348fdca52977bcc173.json) | codex | codex-question-bank | 2026-12-17 |
-| [整理试卷并导出PDF](usage/codex/codex_e0b40c84e78b5a67bb8629e8.json) | codex | codex-question-bank | 2026-12-17 |
-| [Guardian review](usage/codex/codex_fa786ffcba2c1b3e7afd01d9.json) | codex | codex-question-bank | 2026-12-17 |
-| [在HY中按要求完成](usage/antigravity/antigravity_1829be82f691f5b1c1d44526.json) | antigravity | Other&#95;Assignments | 2026-12-17 |
-| [a25fc016-23f2-4589-9a11-a105413b2c86](usage/antigravity/antigravity_4a35bf3eb7a93cada761e7df.json) | antigravity | Other&#95;Assignments | 2026-12-17 |
+| [更新 Subcon 默认设置与赞美展示](usage/codex/codex_e03416935e77d498717ef604.json) | codex | agy-Subcon | 2026-12-17 |
+| [Guardian review](usage/codex/codex_9be5fb23e93fa1ab61211efe.json) | codex | agy-Subcon | 2026-12-17 |
+| [添加 Codex 模型选择与强力模式](usage/codex/codex_bd8c5e007bdba0bb58b3d8d0.json) | codex | agy-Subcon | 2026-12-17 |
+| [Guardian review](usage/codex/codex_47692738ca7c272056e533b1.json) | codex | agy-Subcon | 2026-12-17 |
+| [请按照 agy-Subcon 插件当前的调度模式处理一项简短的通用文本任务。把 The build passed. 翻译成简体中文。仅限使用 agy-subcon 提供的 MCP 工具，禁止操作其他项](usage/antigravity/antigravity_d7215e265898ab9bfb49a33c.json) | antigravity | empty | 2026-12-17 |
+| [请按照 agy-Subcon 插件当前的调度模式处理一项简短的通用文本任务。把 The build passed. 翻译成简体中文。仅限使用 agy-subcon 提供的 MCP 工具，禁止操作其他项](usage/antigravity/antigravity_e51d9904f5752fc686932a05.json) | antigravity | empty | 2026-12-17 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
