@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,173.08 | 41,537/45,410 条用量已定价 |
-| 总 Token | 5,951,370,643 | 92 个会话缺少用量 |
-| 会话 | 1,695 | 当前归档范围 |
+| 估算总成本 | $1,181.38 | 41,615/45,505 条用量已定价 |
+| 总 Token | 5,962,262,677 | 92 个会话缺少用量 |
+| 会话 | 1,703 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -18,7 +18,7 @@
 
 | 项目 | Token | 会话 | 估算成本 |
 | --- | ---: | ---: | ---: |
-| Codex | 1,132,264,349 | 483 | $157.92 |
+| Codex | 1,133,238,380 | 484 | $157.92 |
 | codex-question-bank | 697,930,343 | 93 | $104.92 |
 | docker-easyconnect | 494,467,937 | 103 | $80.52 |
 | NodesSubManage | 483,928,799 | 77 | $98.46 |
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [整理为 Markdown](usage/codex/codex_c23c7c19a24f391db00274b9.json) | codex | Codex | 2026-12-24 |
-| [导出微信聊天记录](usage/dsh/dsh_dc35526e6953f08319fc8794.json) | dsh | wechat-macos-reverse | 2026-12-24 |
-| [session-287564b0-f2da-4bad-8e60-314f59e21da8](usage/dsh/dsh_cabf5dcd459c7fda1883e4c9.json) | dsh | DSH | 2026-12-24 |
-| [导出与她的微信聊天记录](usage/codex/codex_497a01245cb9be4ee14c3896.json) | codex | Codex | 2026-12-24 |
-| [分析项目](usage/codex/codex_72e78c998abc6afee21d02dd.json) | codex | Reloc2 | 2026-12-24 |
-| [不定积分的Euler代换和技巧](usage/claude/claude_a73baea0bb59dd07cda6cda7.json) | claude | HappaNotes | 2026-12-24 |
+| [Write Detailed Analysis Report For 261224.md](usage/antigravity/antigravity_442bba31b0cc21eb11d30901.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [34751905-3dd3-4fb6-bd83-eb82621a4c8b](usage/antigravity/antigravity_bfdee4bd9bdd64c96cb56d3d.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [5a8f3fd5-b016-4a9f-8bc8-bd3c8f7293c3](usage/antigravity/antigravity_1a5054cf9ea83e305501303d.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [ac67dd72-df32-43fc-82da-94dd4a75e15f](usage/antigravity/antigravity_231dfd25c60bb09628759f32.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [b72c5fcb-5bd4-4a28-ba26-8ea8bbd1add2](usage/antigravity/antigravity_989a7053b049aa85930ad569.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [76c8a7e3-7d2e-4c5f-b2ae-19cc718474e3](usage/antigravity/antigravity_6246d1e401b78db2c288b337.json) | antigravity | Antigravity-Work | 2026-12-24 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
