@@ -4,13 +4,13 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,181.38 | 41,615/45,505 条用量已定价 |
-| 总 Token | 5,962,262,677 | 92 个会话缺少用量 |
-| 会话 | 1,703 | 当前归档范围 |
+| 估算总成本 | $1,190.17 | 41,741/45,848 条用量已定价 |
+| 总 Token | 6,004,455,325 | 92 个会话缺少用量 |
+| 会话 | 1,715 | 当前归档范围 |
 
 ### Token 活跃度
 
-2025-12-25 至 2026-12-24 · 按本地日期统计，绿色越浅表示用量越高。
+2025-12-26 至 2026-12-25 · 按本地日期统计，绿色越浅表示用量越高。
 
 ![过去一年每日 Token 用量热力图](ragdoll-token-activity.svg)
 
@@ -22,7 +22,7 @@
 | codex-question-bank | 697,930,343 | 93 | $104.92 |
 | docker-easyconnect | 494,467,937 | 103 | $80.52 |
 | NodesSubManage | 483,928,799 | 77 | $98.46 |
-| PrivateWork | 413,342,108 | 123 | $58.35 |
+| PrivateWork | 417,516,196 | 124 | $60.34 |
 | Motion | 393,040,743 | 37 | $174.59 |
 | Ragdoll | 350,524,282 | 77 | $61.98 |
 | DSH | 315,901,474 | 64 | $29.04 |
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [Write Detailed Analysis Report For 261224.md](usage/antigravity/antigravity_442bba31b0cc21eb11d30901.json) | antigravity | Antigravity-Work | 2026-12-24 |
-| [34751905-3dd3-4fb6-bd83-eb82621a4c8b](usage/antigravity/antigravity_bfdee4bd9bdd64c96cb56d3d.json) | antigravity | Antigravity-Work | 2026-12-24 |
-| [5a8f3fd5-b016-4a9f-8bc8-bd3c8f7293c3](usage/antigravity/antigravity_1a5054cf9ea83e305501303d.json) | antigravity | Antigravity-Work | 2026-12-24 |
-| [ac67dd72-df32-43fc-82da-94dd4a75e15f](usage/antigravity/antigravity_231dfd25c60bb09628759f32.json) | antigravity | Antigravity-Work | 2026-12-24 |
-| [b72c5fcb-5bd4-4a28-ba26-8ea8bbd1add2](usage/antigravity/antigravity_989a7053b049aa85930ad569.json) | antigravity | Antigravity-Work | 2026-12-24 |
-| [76c8a7e3-7d2e-4c5f-b2ae-19cc718474e3](usage/antigravity/antigravity_6246d1e401b78db2c288b337.json) | antigravity | Antigravity-Work | 2026-12-24 |
+| [根据今天英语课上的录音和我考试的范围和之前我的资料整理一份复习资料 md和pdf](usage/codex/codex_4d9d98b850fc3e6fe7e1ddbb.json) | codex | Private-Notes | 2026-12-25 |
+| [Guardian review](usage/codex/codex_9384025b66ef3bb574737523.json) | codex | Private-Notes | 2026-12-25 |
+| [开发多平台额度查看工具](usage/codex/codex_84684041902c959e58134e17.json) | codex | Scripting | 2026-12-25 |
+| [Guardian review](usage/codex/codex_b7f70fadcf326d10d35a1bd4.json) | codex | Scripting | 2026-12-25 |
+| [Guardian review](usage/codex/codex_ee1ee9f83f2fd7ab500ecb33.json) | codex | Private-Notes | 2026-12-25 |
+| [Guardian review](usage/codex/codex_0c64fadc73594821a1748664.json) | codex | Private-Notes | 2026-12-25 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
