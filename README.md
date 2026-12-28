@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,233.08 | 42,382/47,550 条用量已定价 |
-| 总 Token | 6,206,337,578 | 93 个会话缺少用量 |
-| 会话 | 1,781 | 当前归档范围 |
+| 估算总成本 | $1,241.26 | 42,693/48,297 条用量已定价 |
+| 总 Token | 6,278,246,342 | 94 个会话缺少用量 |
+| 会话 | 1,810 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [按重点重排302真题复习卷](usage/codex/codex_ab3fe5126fea9ac53b9557f5.json) | codex | codex-question-bank | 2026-12-28 |
-| [Guardian review](usage/codex/codex_580ae848a0e9a48b184feb6f.json) | codex | codex-question-bank | 2026-12-28 |
-| [整理线代302复习卷题目](usage/codex/codex_dea40a57cb472b5a1c737d7c.json) | codex | codex-question-bank | 2026-12-28 |
-| [确认下学期选课要求](usage/codex/codex_354c9683d407a36b76ceaeb1.json) | codex | Hziee-Resources | 2026-12-28 |
-| [确认下学期选课要求](usage/codex/codex_435ccf35453ea5e4cd811310.json) | codex | Hziee-Resources | 2026-12-28 |
-| [Math Final Exam Topics](usage/antigravity/antigravity_ad9fed07fb150d7957352fbc.json) | antigravity | PrivateWork | 2026-12-28 |
+| [HZIEE 选课程序停止运行原因](usage/antigravity/antigravity_fb7e89fb1266a2d320f9415b.json) | antigravity | Hziee-Resources | 2026-12-28 |
+| [Tampermonkey Script Enable Status](usage/antigravity/antigravity_e38695b24ae237f8a44f7f03.json) | antigravity | Hziee-Resources | 2026-12-28 |
+| [Auto CourseGrabber Reference Review](usage/antigravity/antigravity_8f36e5019f7942dc7e52ebda.json) | antigravity | Hziee-Resources | 2026-12-28 |
+| [# Task Spec (由 Antigravity 总控下发) 目标：将父目录 course-selection/ 中的 HZIEE 选课核心能力合并进当前仓库（Auto&#95;courseGrabber](usage/codex/codex_b3718a77a72e5f14167eeac0.json) | codex | Auto&#95;courseGrabber | 2026-12-28 |
+| [{ "type": "image", "attachment": { "attachmentId": "sha256:67f130d4da6d34c2bb7c43b7ce2365639619996e9](usage/dsh/dsh_9b1d1b16b7f35ff3003b8048.json) | dsh | Hziee-Resources | 2026-12-28 |
+| [修复插件版本号递增问题](usage/antigravity/antigravity_c78756de4ad13e245da67ee7.json) | antigravity | Hziee-Resources | 2026-12-28 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
