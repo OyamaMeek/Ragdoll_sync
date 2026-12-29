@@ -4,13 +4,13 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,241.26 | 42,693/48,297 条用量已定价 |
-| 总 Token | 6,278,246,342 | 94 个会话缺少用量 |
-| 会话 | 1,810 | 当前归档范围 |
+| 估算总成本 | $1,245.62 | 43,482/50,142 条用量已定价 |
+| 总 Token | 6,493,346,799 | 95 个会话缺少用量 |
+| 会话 | 1,850 | 当前归档范围 |
 
 ### Token 活跃度
 
-2025-12-29 至 2026-12-28 · 按本地日期统计，绿色越浅表示用量越高。
+2025-12-30 至 2026-12-29 · 按本地日期统计，绿色越浅表示用量越高。
 
 ![过去一年每日 Token 用量热力图](ragdoll-token-activity.svg)
 
@@ -25,18 +25,18 @@
 | PrivateWork | 418,296,009 | 124 | $60.34 |
 | Motion | 393,040,743 | 37 | $174.59 |
 | Ragdoll | 350,524,282 | 77 | $61.98 |
-| DSH | 319,267,435 | 64 | $29.14 |
+| DSH | 319,404,815 | 65 | $29.15 |
 
 ### 最近会话
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [HZIEE 选课程序停止运行原因](usage/antigravity/antigravity_fb7e89fb1266a2d320f9415b.json) | antigravity | Hziee-Resources | 2026-12-28 |
-| [Tampermonkey Script Enable Status](usage/antigravity/antigravity_e38695b24ae237f8a44f7f03.json) | antigravity | Hziee-Resources | 2026-12-28 |
-| [Auto CourseGrabber Reference Review](usage/antigravity/antigravity_8f36e5019f7942dc7e52ebda.json) | antigravity | Hziee-Resources | 2026-12-28 |
-| [# Task Spec (由 Antigravity 总控下发) 目标：将父目录 course-selection/ 中的 HZIEE 选课核心能力合并进当前仓库（Auto&#95;courseGrabber](usage/codex/codex_b3718a77a72e5f14167eeac0.json) | codex | Auto&#95;courseGrabber | 2026-12-28 |
-| [{ "type": "image", "attachment": { "attachmentId": "sha256:67f130d4da6d34c2bb7c43b7ce2365639619996e9](usage/dsh/dsh_9b1d1b16b7f35ff3003b8048.json) | dsh | Hziee-Resources | 2026-12-28 |
-| [修复插件版本号递增问题](usage/antigravity/antigravity_c78756de4ad13e245da67ee7.json) | antigravity | Hziee-Resources | 2026-12-28 |
+| [排查手机端异常](usage/codex/codex_1f46e29c6f84d22498dc8260.json) | codex | Hziee-EAS | 2026-12-29 |
+| [Guardian review](usage/codex/codex_0c9f778d385f84def6b5c6fc.json) | codex | Hziee-EAS | 2026-12-29 |
+| [Guardian review](usage/codex/codex_a9e817d0f36c466f55064f07.json) | codex | Hziee-EAS | 2026-12-29 |
+| [Guardian review](usage/codex/codex_48bb9fe4fab8d77e169175b7.json) | codex | Hziee-EAS | 2026-12-29 |
+| [Remove key length limit](usage/codex/codex_b19fb493a82ba726f25ecd32.json) | codex | Hziee-EAS | 2026-12-29 |
+| [Guardian review](usage/codex/codex_ca3b07e988baa4fdfac8ae53.json) | codex | Hziee-EAS | 2026-12-29 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
