@@ -4,13 +4,13 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,249.20 | 43,651/51,462 条用量已定价 |
-| 总 Token | 6,653,066,078 | 99 个会话缺少用量 |
-| 会话 | 1,885 | 当前归档范围 |
+| 估算总成本 | $1,249.20 | 43,668/51,622 条用量已定价 |
+| 总 Token | 6,673,982,256 | 101 个会话缺少用量 |
+| 会话 | 1,890 | 当前归档范围 |
 
 ### Token 活跃度
 
-2025-12-30 至 2026-12-29 · 按本地日期统计，绿色越浅表示用量越高。
+2025-12-31 至 2026-12-30 · 按本地日期统计，绿色越浅表示用量越高。
 
 ![过去一年每日 Token 用量热力图](ragdoll-token-activity.svg)
 
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [合并 HzieeFaced 照片](usage/codex/codex_1fb4f9e94ad2ae88156108c2.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_b94f04376e9b16bcacfb89dd.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_5bc4c29fcd93de0e5e63caf6.json) | codex | Hziee-EAS | 2026-12-29 |
-| [查询毕业要求与体育学分补救](usage/codex/codex_b39aed927334a5b06ccd592f.json) | codex | Hziee-Resources | 2026-12-29 |
-| [Guardian review](usage/codex/codex_3637ccaab957af8347251dab.json) | codex | Hziee-EAS | 2026-12-29 |
-| [将学生手册 OCR 转为 Markdown](usage/codex/codex_6f0326c88feec70c666e84a4.json) | codex | Hziee-Resources | 2026-12-29 |
+| [Guardian review](usage/codex/codex_547cf0532776984d844ccf0f.json) | codex | Hziee-EAS | 2026-12-30 |
+| [合并 HzieeFaced 照片](usage/codex/codex_1fb4f9e94ad2ae88156108c2.json) | codex | Hziee-EAS | 2026-12-30 |
+| [Guardian review](usage/codex/codex_d94ac318da4b20784bb86bb4.json) | codex | Private-Notes | 2026-12-30 |
+| [根据今天英语课上的录音和我考试的范围和之前我的资料整理一份复习资料 md和pdf](usage/codex/codex_4d9d98b850fc3e6fe7e1ddbb.json) | codex | Private-Notes | 2026-12-30 |
+| [Guardian review](usage/codex/codex_39652438888c82997f698b48.json) | codex | Hziee-EAS | 2026-12-30 |
+| [Guardian review](usage/codex/codex_48e7d4c5d9c8a995fa00c2b4.json) | codex | Hziee-EAS | 2026-12-30 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
