@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,245.62 | 43,482/50,142 条用量已定价 |
-| 总 Token | 6,493,346,799 | 95 个会话缺少用量 |
-| 会话 | 1,850 | 当前归档范围 |
+| 估算总成本 | $1,249.20 | 43,635/51,363 条用量已定价 |
+| 总 Token | 6,637,937,618 | 99 个会话缺少用量 |
+| 会话 | 1,883 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -18,7 +18,7 @@
 
 | 项目 | Token | 会话 | 估算成本 |
 | --- | ---: | ---: | ---: |
-| Codex | 1,173,188,711 | 495 | $157.92 |
+| Codex | 1,226,009,726 | 507 | $157.92 |
 | codex-question-bank | 738,588,922 | 102 | $109.31 |
 | docker-easyconnect | 494,467,937 | 103 | $80.52 |
 | NodesSubManage | 488,690,781 | 78 | $98.46 |
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [排查手机端异常](usage/codex/codex_1f46e29c6f84d22498dc8260.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_0c9f778d385f84def6b5c6fc.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_a9e817d0f36c466f55064f07.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_48bb9fe4fab8d77e169175b7.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Remove key length limit](usage/codex/codex_b19fb493a82ba726f25ecd32.json) | codex | Hziee-EAS | 2026-12-29 |
-| [Guardian review](usage/codex/codex_ca3b07e988baa4fdfac8ae53.json) | codex | Hziee-EAS | 2026-12-29 |
+| [合并 HzieeFaced 照片](usage/codex/codex_1fb4f9e94ad2ae88156108c2.json) | codex | Hziee-EAS | 2026-12-29 |
+| [查询毕业要求与体育学分补救](usage/codex/codex_b39aed927334a5b06ccd592f.json) | codex | Hziee-Resources | 2026-12-29 |
+| [Guardian review](usage/codex/codex_3637ccaab957af8347251dab.json) | codex | Hziee-EAS | 2026-12-29 |
+| [将学生手册 OCR 转为 Markdown](usage/codex/codex_6f0326c88feec70c666e84a4.json) | codex | Hziee-Resources | 2026-12-29 |
+| [English Study Materials UI Redesign](usage/antigravity/antigravity_311e53514ea594b5a5916f34.json) | antigravity | Private-Notes | 2026-12-29 |
+| [session-ef4f45e2-78b5-4a9c-970e-7fa485c36b01](usage/dsh/dsh_304bfe23eade95e2c2a459c0.json) | dsh | Hziee-EAS | 2026-12-29 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
