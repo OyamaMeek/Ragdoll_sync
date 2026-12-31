@@ -4,9 +4,9 @@
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
-| 估算总成本 | $1,253.86 | 43,802/52,672 条用量已定价 |
-| 总 Token | 6,808,216,042 | 105 个会话缺少用量 |
-| 会话 | 1,917 | 当前归档范围 |
+| 估算总成本 | $1,256.36 | 43,848/52,802 条用量已定价 |
+| 总 Token | 6,826,712,993 | 107 个会话缺少用量 |
+| 会话 | 1,923 | 当前归档范围 |
 
 ### Token 活跃度
 
@@ -18,11 +18,11 @@
 
 | 项目 | Token | 会话 | 估算成本 |
 | --- | ---: | ---: | ---: |
-| Codex | 1,232,999,466 | 512 | $157.92 |
+| Codex | 1,233,030,947 | 513 | $157.92 |
 | codex-question-bank | 738,588,922 | 102 | $109.31 |
 | docker-easyconnect | 494,467,937 | 103 | $80.52 |
 | NodesSubManage | 488,690,781 | 78 | $98.46 |
-| PrivateWork | 454,862,798 | 127 | $60.34 |
+| PrivateWork | 468,558,663 | 131 | $60.34 |
 | Motion | 393,040,743 | 37 | $174.59 |
 | Ragdoll | 353,599,249 | 79 | $61.98 |
 | DSH | 319,404,815 | 65 | $29.15 |
@@ -31,12 +31,12 @@
 
 | 会话 | 来源 | 项目 | 更新日期 |
 | --- | --- | --- | --- |
-| [Guardian review](usage/codex/codex_4ba8450a5e2a3f6087f2765a.json) | codex | HappaNotes | 2026-12-31 |
-| [Guardian review](usage/codex/codex_023565c2d9577093730ccc22.json) | codex | HappaNotes | 2026-12-31 |
-| [整理线性代数复习资料](usage/codex/codex_fa75c2a276357fe4e32182fb.json) | codex | HappaNotes | 2026-12-31 |
-| [C语言试卷生成](usage/claude/claude_8c007292b846480ce82ae8b1.json) | claude | cc-question-bank | 2026-12-31 |
-| [微积分技巧题改版](usage/claude/claude_80e74c6567f95f94295b4e2a.json) | claude | cc-question-bank | 2026-12-31 |
-| [积分技巧题目查找](usage/claude/claude_c7e92605685bb732741ed3f8.json) | claude | HappaNotes | 2026-12-31 |
+| [梳理新苗计划申报可做事项](usage/codex/codex_50523993c7dfebaf89ba2490.json) | codex | PrivateWork | 2026-12-31 |
+| [实现脚本](usage/codex/codex_31b0c9d053882505a47eeafe.json) | codex | Codex | 2026-12-31 |
+| [Guardian review](usage/codex/codex_96dda5da59d75fa1c1ab39c7.json) | codex | PrivateWork | 2026-12-31 |
+| [分析并说明抓包方法](usage/codex/codex_b09b0923070e2770953cb471.json) | codex | CVE-2026-114015 | 2026-12-31 |
+| [在 Orca 中实现破甲指挥 GPT](usage/codex/codex_fa1d9073108a1f2cc440fae4.json) | codex | Codex | 2026-12-31 |
+| [GitHub Profile Readme 美化指南](usage/antigravity/antigravity_8d5e86e8f4ad2b3aa03b4a91.json) | antigravity | Antigravity-Work | 2026-12-31 |
 
 成本按当前价格表以美元估算，实际账单以服务商为准。
 
